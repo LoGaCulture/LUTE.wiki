@@ -38,4 +38,5 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * Adding New Variables
 * Customising Prefabs and Exisiting Scripts
 # LUTE Cookbook
-* [The Cookbook](Cookbook)
+* [Using the Cookbook](Cookbook)
+* [Example One: Ghost Hunt](Cookbook)
