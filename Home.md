@@ -11,6 +11,7 @@ We offer a library of learning materials here which is currently being written.
 
 A comprehensive list of pages is found to the right, and you can use the search function within this guide [here](https://github.com/search?q=repo%3AIoIoToTM%2FLoGaCulture-Authorship-Tool+&type=wikis).
 
+# Getting Started with LUTE
 * [About LUTE](About_LUTE)
 * [Installation](Installation)
 * [The Basics](The_Basics)
@@ -23,14 +24,12 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Maps and Locations](Maps_Locations)
 * [Extended Reality](Extended_Reality)
 * [Save System](Save_System)
+# Making Games with LUTE
 * [Blueprints](Blueprints)
 * [Inventory](Inventory)
 * [Achievements](Achievements)
-* [The Cookbook](Cookbook)
 * [Third-Party Support and Prerequisites](Third_Party)
-
-# Developers
-
+# Advanced LUTE Development
 * Coding Tips
 * Coding Standard
 * Contributions
@@ -38,3 +37,5 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * Adding New Event Handlers
 * Adding New Variables
 * Customising Prefabs and Exisiting Scripts
+# LUTE Cookbook
+* [The Cookbook](Cookbook)
