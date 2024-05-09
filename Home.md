@@ -19,7 +19,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Nodes](Nodes)
 * [Groups](Groups)
 * [Unlocking Nodes/Groups](Unlocking_Nodes)
-* [Variables and Conditional Statements](Variables_Condition_Statements)
+* [Variables and Condition Statements](Variables_Condition_Statements)
 * [Annotations](Annotations)
 * [Maps and Locations](Maps_Locations)
 * [Extended Reality](Extended_Reality)
