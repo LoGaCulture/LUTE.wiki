@@ -1,0 +1,1 @@
+Details on adding new characters for the purposes of dialogue and conversation trees.
