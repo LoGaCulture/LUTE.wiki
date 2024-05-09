@@ -1,1 +1,1 @@
-Info on other packages that are used in this and how licensing works.
+Info on other packages that are used in LUTE and how licensing works.
