@@ -31,9 +31,9 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Changelog](Changelog)
 # Making Games with LUTE
 * [Blueprints](Blueprints)
+* [Feedbacks](Feedbacks)
 * [Inventory](Inventory)
 * [Achievements](Achievements)
-* [Feedbacks](Feedbacks)
 # Advanced LUTE Development
 * Coding Tips
 * Coding Standard
