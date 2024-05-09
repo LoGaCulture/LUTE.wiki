@@ -99,3 +99,10 @@ Another common use case for Location Variables is to use them in [Condition Stat
 ![updateEvent](https://github.com/LoGaCulture/LUTE/assets/9216959/ad7ad6f9-ca8e-4dce-bd50-6b29ea651e43)
 
 # Demo Map Mode
+Oftentimes, we are not at the location to test our experiences in full. As such, we provide a way to test locations remotely using 'Demo Map Mode'. When this mode is active, a central target image will be displayed when using the map in Play Mode and this will act as the dummy player location; if this image gets in range of a given location then it will satisfy the location check.
+
+To toggle this mode, select your Flow Engine object in the scene and toggle the 'Demo Map Mode' boolean check:
+
+![demoMapMode](https://github.com/LoGaCulture/LUTE/assets/9216959/c75030a6-76ac-4dfb-8a7c-288148bdc15b)
+
+When unchecked, the physical location of a given device will be used (a permission check will have to be accepted when the experience requires the location of the device and it is the first time the application has been launched on a specific device).
