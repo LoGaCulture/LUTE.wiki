@@ -38,5 +38,20 @@ Much like we would define the scope of a variable in C#, we can do the same in L
 
 When looking for variables, the Engine will first look for variables on itself and then for any public variables contained on other active Engines in the scene.
 
+# Condition Statements
 
-Also add a section on collections and a bit on condition statements
+## Define: Condition Statements
+
+## Various Statements Usable
+
+# Collections
+
+## Define: Colletion
+
+## Define: Collection Types and Variable
+
+## Working with Collections
+
+## Supporting Collections
+
+## Adding New Collections
