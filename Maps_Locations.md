@@ -66,9 +66,36 @@ In our example, we name our location 'Info Hub' with the colour white and a cust
 Adding custom icons will require you to ensure that the locations are not too big or too small on the map but pleae ping us on Discord/Issue request on GitHub for more information on this.
 
 # Using Location Variable on Nodes
+Now we have a new location, we can use this a multitude of ways. Quite often we will have content that will commence on a given Node and this will require players to be a specific location to be executed. Rather than using a series of complex condition statements for every piece of content, we simplify this by including a property on each Node called `Node Location` which ensures that the Node will not execute until the player has arrived at the specific location.
+
+To set up a Node with our new variable we will:
+
+1. Select the desired Node.
+2. Find the `Node Location` property drop-down.
+
+![nodeLocation](https://github.com/LoGaCulture/LUTE/assets/9216959/66301466-1fbb-433c-9f3f-966fa38eeb64)
+
+
+3. Choose the most recent Location Variable we just created.
+
+This will ensure that the Node will never execute even if it has an `Game Started Event Handler` unless the Location has been met.
 
 # Using Locations in Condition Statements
+Another common use case for Location Variables is to use them in [Condition Statements](Variables_Condition_Statements). For example, perhaps some Orders on a Node will want to fire whereas some will require a Location to be met. To do so:
+
+1. Select your desired Node.
+2. Add a `Logic>If` Order to this Node.
+
+![ifOrderChosen](https://github.com/LoGaCulture/LUTE/assets/9216959/677583b3-8ea2-4be2-95aa-fbf9cb6b1fa3)
+
+3. Select the Order and observe the Order Inpsector.
+4. From the `Variable` drop-down select the newly created Location Variable.
+
+![locationVariable](https://github.com/LoGaCulture/LUTE/assets/9216959/fa88ee53-be2b-453a-a3e6-8b7b832b8666)
+
+5. You can either choose 'Equals' or 'Does Not Equal' for the `Compare` field which will either evaluate and return true if the player is or is not at the location, respectively. In our case, we state is as 'Equal' ensuring that the Orders will not execute until the player has reached this location.
+6. If you wish for this behaviour to only be called once after the prior Orders have been completed then we are done. However, if you wish for statement to constantly be checking and execute when player reaches a location then please ensure that the Node is Activated By `Update` (ensuring that the condition statement is being evaulated every frame or so).
+
+![updateEvent](https://github.com/LoGaCulture/LUTE/assets/9216959/ad7ad6f9-ca8e-4dce-bd50-6b29ea651e43)
 
 # Demo Map Mode
-
-# Going Further with the Map
