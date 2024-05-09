@@ -139,14 +139,35 @@ Quite often in narrative experiences we will make players decide on which direct
 The crux of this example relies on the `Choice` Order:
 
 1. Create new Node and name this 'Question'.
-2. Add a `Dialogue` Order to this Node with your question - in this case we ask 'What Galaxy do we live in?'
+2. Add a `Dialogue` Order to this Node with your question - in this case we ask 'What Galaxy do we live in?'. If you are not using the basic Engine/Node system then ensure that this Node is activated by 'Game Started'. Also uncheck the 'Wait For Click' toggle so we proceed to the next Order once we have been shown the text automatically.
+
+![basicChoiceStart](https://github.com/LoGaCulture/LUTE/assets/9216959/1d3a1319-811b-4598-a6f3-7e9d72a340c9)
+
 3. Create a new Node and name this 'Correct' which will contain a `Dialogue` Order with some text stating that the player answered correctly.
+
+![correctChoice](https://github.com/LoGaCulture/LUTE/assets/9216959/337d42a2-e8e5-4a9e-a7be-5ce6bd7a1ce6)
+
 4. Head on back to the question Node and and the `Narrative>Choice` Order
 5. With this new Order selected, we can add our choice text - in this case we can add the correct answer: 'The Milky Way Galaxy'. Ensure the target Node leads to the 'Correct' Node ensuring that when pressed we show players they were correct.
+
+![correctMenuChoice](https://github.com/LoGaCulture/LUTE/assets/9216959/f3801d3f-a26f-4663-b108-e7d4117658a1)
+
 6. We can now do this for the incorrect answer: add a new Node with a name of 'Inocrrect' and add a `Dialogue` order that gives an incorrect answer prompt (such as "You guessed wrong! Maybe astromony is not for you...").
+
+![incorrectChoice](https://github.com/LoGaCulture/LUTE/assets/9216959/1bad35ee-24d5-4fd3-9a3e-4c32270fb891)
+
 7. Now we head back to our 'Question' Node and add another `Narrative>Choice` Order with an incorrect choice that leads to the 'Incorrect' Node.
 8. You should now see the Flow Engine Window update visually to reflect our changes.
+
+![incorrectMenuChoice](https://github.com/LoGaCulture/LUTE/assets/9216959/2f7ea988-1bd9-4cf3-bf31-24e28818d5b9)
+
 9. Try running the scene and playing through each scenario. If you fancy going a step further then try considering how you would return back to question Node after answering the question using the `Next Node` Order!
+
+![gameChoice](https://github.com/LoGaCulture/LUTE/assets/9216959/c6457660-a995-42f8-98ab-f52b59066c2b)
+
+Upon answering correctly:
+
+![gameCorrectChoice](https://github.com/LoGaCulture/LUTE/assets/9216959/57358e48-e0d2-43ad-9cee-a0165f21ef82)
 
 ## Highlighting Connections
 
