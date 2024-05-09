@@ -74,7 +74,7 @@ For information on the blueprint context item pleae head to [Blueprints](Bluepri
 LUTE currently offers three types of visuals for nodes depending on their behaviour:
 
 1. Event Nodes which are typically rectangular and cyan
-2. Choice Nodes which are typically hexaganonal and blue
+2. Choice Nodes which are typically hexagonal and blue
 3. Normal Nodes which are typically rectangular and orange
 
 ![nodeTypes](https://github.com/LoGaCulture/LUTE/assets/9216959/c9d5e884-d09a-405e-8a99-ef465b740c10)
@@ -82,15 +82,27 @@ LUTE currently offers three types of visuals for nodes depending on their behavi
 For more information on Node Types please read on:
 
 ## Event Nodes
+Typically in Unity we execute code blocks through conditions or using Unity provided methods such as `Start` and `Update`. In LUTE, Nodes can be executed in similar ways but often start executing if the Node has a defined `Execute On Event`. If a Node has any possible Event attaced to it (common examples include Game Started and Update) then then Node will be displayed as a cyan rectangle (unless a custom tint is being used).
 
+![gameStartedNode](https://github.com/LoGaCulture/LUTE/assets/9216959/3775b73c-249d-440c-aa9c-df8528c29ad2)
 
-## Choice Nodes
+In this example, we have creaeted a Node and selected the 'Game Started' to activate the node so any behaviour on this Node will begin as soon as the game has started (or the Editor has entered 'Play Mode'). Displaying an Event Node always overrides any other display types except for when using custom tints.
 
+**Note:** Event Nodes also show some text in triangle braces below the Node itself which describes the type of event this Node has. You can switch this visual off using the `Show Handler Info on Graph` toggle on the Flow Engine object in your scene where the Node is related to.
+
+## Branching Nodes
+If a Node is not an Event Node but contains 2 or more orders which include the 'Next Node', 'Choice', 'Menu Choice' or any other order that may relate to calling or connecting other Nodes and the orders do not share the same target Nodes then the Engine will display the Node as a hexagon.
+
+![choiceNodes](https://github.com/LoGaCulture/LUTE/assets/9216959/9e17e408-4b10-4c01-9269-86acd4ddef9a)
+
+The Flow Engine Window will also draw arrows between the connected Nodes (if they have been provided). More on connections is detailed further below.
 
 ## Normal Nodes
+If a Node is neither an Event Node or Branching Node then it is a 'Normal' Node which is typically displayed as an orange rectangle (if no custom tint is being used). All Node visuals update automatically when you change their setting.
 
+![standardNode](https://github.com/LoGaCulture/LUTE/assets/9216959/7c429b7f-be7d-455a-9196-8f093a54d042)
 
-# Typical Connection Between Nodes
+# Connections Between Nodes
 
 ## Executing Orders in Another Node with `Next Node`
 
