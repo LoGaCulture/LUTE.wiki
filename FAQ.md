@@ -9,9 +9,12 @@ LUTE originated from research within the [LogaCulture](https://logaculture.eu/) 
 [Dr Jack Brett](https://github.com/Jacki3) is the main author of LUTE along with [Dr Yoan-Daniel Malinov ](https://github.com/IoIoToTM).
 
 [Dr David Millard](https://www.southampton.ac.uk/people/5wzk7h/professor-david-millard) and [Dr Charlie Hargood](https://staffprofiles.bournemouth.ac.uk/display/chargood) have also supported this project as principal investigators for the two work packages related to the LoGaCulture project from Bournemouth and Southampton University
+
 # Where can I get LUTE?
+As LUTE is currently not on the Asset Store (but will be soon!) you must download the latest release from our [GitHub page](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/releases/latest).
 
 # What platforms does LUTE support?
+LUTE should run on any platform that is supported by Unity but the support to build projects for iOS/MacOS is still currently limited in regard to the Extended Reality features.
 
 # Is there a specific audience who should use LUTE?
 
