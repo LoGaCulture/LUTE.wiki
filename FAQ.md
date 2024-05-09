@@ -17,9 +17,19 @@ As LUTE is currently not on the Asset Store (but will be soon!) you must downloa
 LUTE should run on any platform that is supported by Unity but the support to build projects for iOS/MacOS is still currently limited in regard to the Extended Reality features.
 
 # Is there a specific audience who should use LUTE?
+LUTE is currently geared towards Unity users familiar with game design, particularly those passionate about creating story-driven experiences. It's a great tool for crafting your first narrative-based game, with the added advantage of being able to leverage engineering knowledge to tweak it further. Think of it as a fully-fledged visual scripting engine, but without the complexity. In the future, we plan to expand the target audience to include those who may not be as technically proficient, ensuring that anyone interested in telling historical stories or creating engaging location-based games can do so easily.
 
 # Where can I learn more on how to use LUTE?
+Checkout the [[Home]] page on the Wiki for more details on [[Installation]] and [[The_Basics]].
 
 # Where can I report bugs or request features?
+You can use our public Discord (just ping a request for this) or use the GitHub Issues page on the LUTE repository.
 
 # Can I contribute to LUTE?
+Absolutely! You can contribute by:
+
+1. Responding to issues and helping on the Discord
+2. Contribute code via GitHub pulls or by posting snippits to Discord or feature requests
+3. Continue to improve our documentation on this Wiki
+4. Make games with LUTE and share them!
+5. Conduct research with LUTE and share your findings with us!
