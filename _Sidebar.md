@@ -1,3 +1,6 @@
 - [[Home]]
 - [[Installation]]
 - [[The_Basics]]
+- [[Glossary]]
+- [[FAQ]]
+- [[Cookbook]]
