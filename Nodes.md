@@ -103,6 +103,12 @@ If a Node is neither an Event Node or Branching Node then it is a 'Normal' Node 
 ![standardNode](https://github.com/LoGaCulture/LUTE/assets/9216959/7c429b7f-be7d-455a-9196-8f093a54d042)
 
 # Connections Between Nodes
+Theoretically, you could design your whole experience or scene in one Node but this would be messy and would become a struggle to maintain. Therefore, we often use multiple Nodes and require methods to pass execution and control between them. Typically we do this using:
+
+1. The `Next Node` Order
+2. The `Choice` Order (whether this is a Dialogue or Menu choice)
+
+## Executing Orders in Another Node with `Next Node`
 The `Next Node` Order tells LUTE to start execution of another Node. There are a few modes to decide upon when doing such an action:
 
 1. We can 'Stop' immediately which stops execution of the current Node and passes control to the target Node.
@@ -114,22 +120,33 @@ To pass control and call another Node we do the following:
 1. Select a Node which will be called at a certain point (in this case when the game starts)
 2. Add another Node which will have some functionality on it
 
-[screen of the two nodes]
+![twoCallNodes](https://github.com/LoGaCulture/LUTE/assets/9216959/516286d6-118c-4b50-934b-80a2bd0b95ad)
 
 3. Add the 'Next Node' order to the first Node by selecting `Flow>Next Node`
 4. With the new Order selected, choose the second created Node from the Target Node drop-down along with the mode type you desire:
 
-[scren of selecting target node]
+![callNode](https://github.com/LoGaCulture/LUTE/assets/9216959/2931ccc2-b045-42bf-9802-7428d6c1f076)
 
 Keeping the Target Engine as default will use the Engine that this Node is attached to
 
-5. You should see an arrow in the Flow Engine Window connecting the two Nodes together. The arrow dictates which way the call is happening (in this case from the first created Node to the second created Node).
+5. You should see an arrow in the Flow Engine Window connecting the two Nodes together. The arrow dictates which way the call is happening (in this case from the first created Node to the second created Node). 
 
-[screen of arrow]
-
-## Executing Orders in Another Node with `Next Node`
+![nextNodeArrow](https://github.com/LoGaCulture/LUTE/assets/9216959/65306b08-059d-4aed-acb7-8e395cfb1309)
 
 ## Executing Another Node Using Choices
+Quite often in narrative experiences we will make players decide on which direction they wish to go in. We can tie many of these choices together to eventually create a branching narrative or conversation. In this example, we will keep it simple by offering a question for players which will have two answers (incorrect and correct) that will either lead to 'Glory' or 'Certain Doom'.
+
+The crux of this example relies on the `Choice` Order:
+
+1. Create new Node and name this 'Question'.
+2. Add a `Dialogue` Order to this Node with your question - in this case we ask 'What Galaxy do we live in?'
+3. Create a new Node and name this 'Correct' which will contain a `Dialogue` Order with some text stating that the player answered correctly.
+4. Head on back to the question Node and and the `Narrative>Choice` Order
+5. With this new Order selected, we can add our choice text - in this case we can add the correct answer: 'The Milky Way Galaxy'. Ensure the target Node leads to the 'Correct' Node ensuring that when pressed we show players they were correct.
+6. We can now do this for the incorrect answer: add a new Node with a name of 'Inocrrect' and add a `Dialogue` order that gives an incorrect answer prompt (such as "You guessed wrong! Maybe astromony is not for you...").
+7. Now we head back to our 'Question' Node and add another `Narrative>Choice` Order with an incorrect choice that leads to the 'Incorrect' Node.
+8. You should now see the Flow Engine Window update visually to reflect our changes.
+9. Try running the scene and playing through each scenario. If you fancy going a step further then try considering how you would return back to question Node after answering the question using the `Next Node` Order!
 
 ## Highlighting Connections
 
