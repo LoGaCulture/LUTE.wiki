@@ -103,6 +103,29 @@ If a Node is neither an Event Node or Branching Node then it is a 'Normal' Node 
 ![standardNode](https://github.com/LoGaCulture/LUTE/assets/9216959/7c429b7f-be7d-455a-9196-8f093a54d042)
 
 # Connections Between Nodes
+The `Next Node` Order tells LUTE to start execution of another Node. There are a few modes to decide upon when doing such an action:
+
+1. We can 'Stop' immediately which stops execution of the current Node and passes control to the target Node.
+2. We can 'Wait Until Finished' which will wait until all Orders on the target Node are completed before passing control back.
+3. We can 'Continue' which will execute the target Node while simultaneously execute the remaning orders on the current Node (this is rather complex so proceed with caution).
+
+To pass control and call another Node we do the following:
+
+1. Select a Node which will be called at a certain point (in this case when the game starts)
+2. Add another Node which will have some functionality on it
+
+[screen of the two nodes]
+
+3. Add the 'Next Node' order to the first Node by selecting `Flow>Next Node`
+4. With the new Order selected, choose the second created Node from the Target Node drop-down along with the mode type you desire:
+
+[scren of selecting target node]
+
+Keeping the Target Engine as default will use the Engine that this Node is attached to
+
+5. You should see an arrow in the Flow Engine Window connecting the two Nodes together. The arrow dictates which way the call is happening (in this case from the first created Node to the second created Node).
+
+[screen of arrow]
 
 ## Executing Orders in Another Node with `Next Node`
 
