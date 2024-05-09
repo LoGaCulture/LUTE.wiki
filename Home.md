@@ -24,11 +24,12 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Maps and Locations](Maps_Locations)
 * [Extended Reality](Extended_Reality)
 * [Save System](Save_System)
+* [Third-Party Support and Prerequisites](Third_Party)
 # Making Games with LUTE
 * [Blueprints](Blueprints)
 * [Inventory](Inventory)
 * [Achievements](Achievements)
-* [Third-Party Support and Prerequisites](Third_Party)
+* [Feedbacks](Feedbacks)
 # Advanced LUTE Development
 * Coding Tips
 * Coding Standard
