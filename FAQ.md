@@ -4,6 +4,8 @@ LUTE is a free, open source tool for crafting engaging location-based narrative 
 LUTE empowers you to create story-driven, location-based XR games focused on cultural heritage.
 
 # Who is behind LUTE?
+LUTE originated from research within the [LogaCulture](https://logaculture.eu/) project. It draws inspiration from notable tools like Fungus, Twine, Inform, and Ren'Py. However, LUTE differs by emphasising locative and XR experiences, rather than solely focusing on narrative-based ones. Additionally, it provides support for integrating custom components, enabling the creation of unique games with added depth and complexity.
+
 
 # Where can I get LUTE?
 
