@@ -39,10 +39,40 @@ Much like we would define the scope of a variable in C#, we can do the same in L
 When looking for variables, the Engine will first look for variables on itself and then for any public variables contained on other active Engines in the scene.
 
 # Condition Statements
+A core aspect of using variables will be setting up condition statements with them. The most basic example that can be used would be an 'if statement' which uses:
 
-## Define: Condition Statements
+* An operation (equals, greater than etc.)
+* A variable (integer, float, string etc.)
+
+To add an if statement as an order, select a Node and then add a new Order: `Logic>If`. Select the new Order and observe the inspector. 
+
+[show the if order being chosen]
+
+The `If` Order uses a list of conditions to avoid having to create unique Orders for every statement required. The first property to determine is the 'Any or All Condition' which, when using multiple condition statements, will return true if either all statements are true or any of them are true. The second property is the 'Size' which allows you to add multiple condition statements to a single Order. In this example, we are only using 1 condition statement so the first property is irrelevant.
+
+[show our example if statement]
+
+In our example, we have chosen 'Lives' as the Variable to use in our statement. Shown by the example above, the 'Compare With' property is asking you what you want to compare the variable in question with (typically, this field reflects the type of the variable provided so in this case we can only enter integers). Finally, our 'Compare' property is asking what comparison operation we wish to use in our evaluation. In this scenario we are:
+
+1. Using 'Lives' as the variable
+2. Comparing this with an integer of 0
+3. Using 'Equals' as our operator
+
+This will return true if the varibale 'Lives' is equal to 0 and will indicate a game over state. Orders that encapuslated within condition statements, such as `If` will be indented to indicate that the condition must evaluate correctly for those orders to be executed. This can be used in tandom with `Else` Orders and `End` Orders to indicate the end of a condition statement check.
+
+[show indentation with else and end]
 
 ## Various Statements Usable
+LUTE allows various condition orders to be used such as:
+
+* `If`
+* `For`
+* `While`
+* `ElseIf`
+* `Else`
+* `End`
+
+These are typically used alongside other Orders and are useful for triggering the loading of other scenes using `Scenes>LoadScene`.
 
 # Collections
 
