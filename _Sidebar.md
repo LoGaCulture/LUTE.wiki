@@ -1,3 +1,3 @@
 - [[Home]]
 - [[Installation]]
-- [[The Basics]]
+- [[The_Basics]]
