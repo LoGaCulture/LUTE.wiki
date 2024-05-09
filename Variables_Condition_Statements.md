@@ -75,13 +75,18 @@ LUTE allows various condition orders to be used such as:
 These are typically used alongside other Orders and are useful for triggering the loading of other scenes using `Scenes>LoadScene`.
 
 # Collections
+`Collections `in LUTE are components that live on individual `GameObjects` (similar to [Characters](Characters). They allow designers to taken on collections of the same of object/type in a generic way and offer lots of operations that typical C# lists offer. Their use is to allow Nodes to take actions which require arrays (or lists).
 
 ## Define: Colletion
+For those that have experience in programming, collections are similar to the concept of an array. Custom collections can take actions on any component that inherits from the base class of `<Collection>`. You can add, remove, iterate and find items using indexes through an array of integers or floats or Nodes (or any type you wish to implement). We have a few collections available but implementing them is not too difficult. For example, [Groups](Groups) are a collection of Nodes.
 
-## Define: Collection Types and Variable
+## Define: Collection Variable
+This variable holds a reference to the Collection itself (i.e., attached to a GameObject one can see the public list and manipulate it). This allows Orders to interact with the collection and find references to certain Collections at runtime.
 
 ## Working with Collections
+You need a type of collection, living on some game object, probably a new one empty one named to make its purpose clear. Then AddComponent to that object ofthe type of collection you need, such as IntCollection, or FloatCollection, etc. You can configure the starting values directly on the component.
 
-## Supporting Collections
+Taking direct actions on collections is similar to any other Order in LUTE, but you will most likely want to take actions on all the items in a collection. For this you will need to iterate through them, the `ForEach` Order is made especially for this purpose, however it is also easy to use a while or range based loop. These may be prefered if indicies are the driving factor your you wish to iterate over the controller in reverse.
 
 ## Adding New Collections
+To add Collections of a specific type, you would inherit from `<GenericCollection>`. Take a look at the predefined Collections to understand this in more depth. You can override any of the generic methods in your custom Collection to support your specific needs and this can be observed in the `<NodeCollection>` class.
