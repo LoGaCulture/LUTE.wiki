@@ -169,6 +169,19 @@ Upon answering correctly:
 
 ![gameCorrectChoice](https://github.com/LoGaCulture/LUTE/assets/9216959/57358e48-e0d2-43ad-9cee-a0165f21ef82)
 
-## Highlighting Connections
-
 # Event Handlers
+As briefly mentioned, Events are just one way to execute a Node or Order. These will follow typical paradigms that are found within Unity such as: 
+
+* Game Started
+* Update
+* Mouse/Input Events
+* Animation Events
+
+Whilst this list is limited, adding Event Handlers is rather simple (see [Event Handlers](Event_Handlers) if you are a somewhat experienced developer.
+
+The most common event that you will likely use will either be **Game Started** or **Update**. To change the Event on a given Node:
+
+1. Select the Node you wish to update the Event for
+2. Find the `Activate By` property in the inspector window and choose from the popup menu of events:
+
+![eventHandlerNode](https://github.com/LoGaCulture/LUTE/assets/9216959/61998cfd-ff12-48d8-9304-59337f5ebfe9)
