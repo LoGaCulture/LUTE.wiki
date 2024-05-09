@@ -5,9 +5,12 @@ Creating a group is a simple process:
 
 1. Ensure you have at least 2 Nodes in your Flow Engine (see [[Nodes]] on the basics).
 2. Using the drag rect (by holding left-click and dragging) select the Nodes you wish to group together.
-3. Right-Click on any of the selected Nodes and select `Group Nodes`
+3. Right-Click on any of the selected Nodes and select `Group Nodes`.
+4. The Group Inspector Window will now be shown.
+
+[show the inspector in screen and go through each aspect creating headings for aspects that require more detail]
 
 
+# Adding Nodes to Exisiting Groups
 
-
-add more info on the more complex context menu items for grouping.
+# Sub-Groups
