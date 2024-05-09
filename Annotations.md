@@ -21,7 +21,7 @@ A specific Order can be added to the list of Orders on any given Node:
 
 ![labelContext](https://github.com/LoGaCulture/LUTE/assets/9216959/9466b99f-e1f4-459c-98f5-f0af9dd09453) ![labelExample](https://github.com/LoGaCulture/LUTE/assets/9216959/fec6768f-114c-4186-93c4-ddc277cd9c61)
 
-# Flow Engine Lines.
+# Flow Engine Lines
 Whilst having labels is a useful way to comment on specific areas of the Flow Engine Window, sometimes to make things clearer we need to point to specific content. We can do this using `Lines`. To add a new line:
 
 1. Ensure a Flow Engine Window is open and an Engine is selected.
@@ -36,7 +36,7 @@ Whilst having labels is a useful way to comment on specific areas of the Flow En
 
 `Lines` work best when combined with `Labels` and `Boxes` to really help highlight areas of the Flow Engine Window.
 
-# Flow Engine Annotation Boxes.
+# Flow Engine Annotation Boxes
 While `Labels` and `Lines` are useful for labelling specific areas of your Window, sometimes you wish to group a section of your Window to visualise logical flows or specific features/areas. You can draw boxes around content which does not impact the exisiting content of the Window using `Annotation Boxes`. To do so:
 
 1. Ensure a Flow Engine Window is open and an Engine is selected.
