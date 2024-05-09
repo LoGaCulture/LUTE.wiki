@@ -29,7 +29,6 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [FAQ](FAQ)
 * [Versions](Versions)
 * [Changelog](Changelog)
-* [Code of Conduct](Manners)
 # Making Games with LUTE
 * [Blueprints](Blueprints)
 * [Inventory](Inventory)
