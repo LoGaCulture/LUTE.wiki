@@ -26,8 +26,76 @@ We find it important to name our nodes in a unique fashion to ensure there is no
 # Creating New Nodes
 Creating new nodes is easy using the Flow Engine Window:
 
-1.
-2.
-3.
+1. Ensure you have created a Flow Engine and the Window is open 
+2. You can either select the 'Add New Node' button in the top left of the window (the '+' sign) or right click anywhere and select 'Add New Node'
 
-Add a useful name and description now!
+![addNewNodeContext](https://github.com/LoGaCulture/LUTE/assets/9216959/b1b0887f-0efa-4135-93f7-c75bb3b89933)
+![addNewNode](https://github.com/LoGaCulture/LUTE/assets/9216959/308ae3f6-c7a6-4e49-a01e-dac243874f99)
+
+3. A new node has been added to the window with a default name and empty order list
+
+Add a useful name and description now before you forget!
+
+# Node Context Menu Items
+When **right-clicking** on a node a context menu pops up with multiple choices related to that node.
+
+![nodeContextMenu](https://github.com/LoGaCulture/LUTE/assets/9216959/f0fcb074-b3f4-4d9d-85a8-b3cc3c2d999d)
+
+## Copying and Cutting
+Nodes can be copied or cut (typical behaviours you find in other software such as word processors) and then can be pasted at another point (removing the original if cut was chosen). Multiple nodes can be selected by using the drag rect (hold down left click anywhere on the window and begin dragging to select multiple nodes). 
+
+![selectRect](https://github.com/LoGaCulture/LUTE/assets/9216959/fddfc2f3-6938-4d1d-a2f6-cbe71578584f)
+
+## Duplicating
+To duplicate (clone / make an exact copy of) a Node, without using copy/cut then: 
+
+1. Right-mouse-click over the Node you wish to duplicate, and choose `menu>Duplicate`
+
+![duplicateNodeContext](https://github.com/LoGaCulture/LUTE/assets/9216959/5edcbd65-89c1-4b8b-b20f-86d5d3fe16c4)
+
+2. A copy of the Node should now have been added to the Engine (with "(copy)" appended the name of the duplicate): 
+
+Remember to add a unique name and descriptor as soon as possible.
+
+## Deleting
+To delete a Block from the current Engine: 
+
+1. Right-mouse-click over the Node you wish to delete, and choose `menu>Delete`
+
+![deleteNodeContext](https://github.com/LoGaCulture/LUTE/assets/9216959/6e86875b-8b0f-4de5-af0f-245277d982a4)
+
+2. The Node should now have been removed from the Engine and Window
+
+If you ever accidently delete a node or cut it or somehow it becomes lost then you can try the shortcut `CTRL (or CMD) + 'Z'` to undo your last action!
+
+For information on the blueprint context item pleae head to [Blueprints](Blueprints).
+
+# Node Types
+LUTE currently offers three types of visuals for nodes depending on their behaviour:
+
+1. Event Nodes which are typically rectangular and cyan
+2. Choice Nodes which are typically hexaganonal and blue
+3. Normal Nodes which are typically rectangular and orange
+
+![nodeTypes](https://github.com/LoGaCulture/LUTE/assets/9216959/c9d5e884-d09a-405e-8a99-ef465b740c10)
+
+For more information on Node Types please read on:
+
+## Event Nodes
+
+
+## Choice Nodes
+
+
+## Normal Nodes
+
+
+# Typical Connection Between Nodes
+
+## Executing Orders in Another Node with `Next Node`
+
+## Executing Another Node Using Choices
+
+## Highlighting Connections
+
+# Event Handlers
