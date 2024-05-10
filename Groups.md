@@ -40,10 +40,24 @@ If you wish to apply the settings and parameters of a given Group to all the Nod
 ![groupNodeUpdate](https://github.com/LoGaCulture/LUTE/assets/9216959/2bc28cc5-a426-4eba-a480-92d77066d4c8)
 
 # Group Context Menu Items
+Upon right-clicking a Group, we are offered two options:
+
+![groupContext](https://github.com/LoGaCulture/LUTE/assets/9216959/6bb908be-f701-41fc-8048-562b4523e708)
 
 ## Ungrouping Groups
+Ungrouping an entire Group will remove all of the Nodes from that Group and reset their parameters back (i.e., remove any relation they had to the Group). 
 
 ### Ungrouping Individual Nodes
+Sometimes we may want to remove a Node from a specific Group, to do so:
+
+1. Ensure you have a Group of Nodes.
+2. Right-click on the Node you wish to remove from that Group:
+
+![groupRemoveNode](https://github.com/LoGaCulture/LUTE/assets/9216959/aa803cd2-ec17-44c4-92d1-ef64839dcfe2)
+
+3. Select 'Ungroup' and, if required, move the Node to outside of the Group area:
+
+![groupRemovedNode](https://github.com/LoGaCulture/LUTE/assets/9216959/966e21bf-1f28-4100-8cb2-4d8c9764caad)
 
 ## Duplicating Groups
 
