@@ -52,4 +52,12 @@ This is the simplest way to add a 3D object to the AR feed on the phone. There a
 * Then you have 3 options, where you can select whether the user can rotate, scale, and move the object around;
 
 
+# Place Object at Location
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/96689789-46d1-41c0-9ef6-87026e8b83b4)
+
+For this, you need to have created a LocationVariable in the LUTE engine beforehand, with the specified GPS coordinates you want for the object to spawn at. You then have access to that Variable in the location row, as well as the game object you want to place, and a given name to that object for later reference.
+
+#
+
 
