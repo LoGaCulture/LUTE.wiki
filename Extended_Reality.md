@@ -39,5 +39,17 @@ For the script to be able to access the images during runtime, each image needs 
 
 If you have followed the two important things, you should now be able to use the order and it should track the image once detected, putting the 3D object on top of it. Keep in mind that the way the algorithm works, the more images you have, the more computation needs to be done on each frame, thus slowing down the app - don't use too many images, and test often.
 
+# Place object on a plane
+
+This is the simplest way to add a 3D object to the AR feed on the phone. There are a number of options to choose from:
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/0cf8158d-da50-4aa1-87f4-66a2143554c8)
+
+* First off, the actual game object you want to place in AR;
+* You have to give the object a name, so you can reference that object in other orders;
+* You can specify if you want the object to specifically be put on a Horizontal or Vertical detected plane, or if you don't care which one, you can choose None;
+* You can either choose for the phone to automatically place the object in the scene as soon as it detects the specified plane alignment, or if the user has to click on the screen to place it on that plane;
+* Then you have 3 options, where you can select whether the user can rotate, scale, and move the object around;
+
 
 
