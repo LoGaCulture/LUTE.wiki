@@ -45,7 +45,9 @@ Upon right-clicking a Group, we are offered two options:
 ![groupContext](https://github.com/LoGaCulture/LUTE/assets/9216959/6bb908be-f701-41fc-8048-562b4523e708)
 
 ## Ungrouping Groups
-Ungrouping an entire Group will remove all of the Nodes from that Group and reset their parameters back (i.e., remove any relation they had to the Group). 
+Ungrouping an entire Group will remove all of the Nodes from that Group and reset their parameters back (i.e., remove any relation they had to the Group).
+
+[show before/after]
 
 ### Ungrouping Individual Nodes
 Sometimes we may want to remove a Node from a specific Group, to do so:
@@ -59,10 +61,28 @@ Sometimes we may want to remove a Node from a specific Group, to do so:
 
 ![groupRemovedNode](https://github.com/LoGaCulture/LUTE/assets/9216959/966e21bf-1f28-4100-8cb2-4d8c9764caad)
 
-## Duplicating Groups
-
 # Minimising Groups
+We often find ourselves with rather complex experiences which are comprised of many Nodes and Groups. Therefore, we find it useful to minimise content and we can do just this with Group minimisation:
+
+1. Select a Group.
+2. Select the 'Minimise' button in the Group toolbar:
+
+![groupMinimiseButton](https://github.com/LoGaCulture/LUTE/assets/9216959/08b9174b-78fe-4789-8db8-1b9e8ec87099)
+
+3. You can still drag your Group around and then maximise it again at another area of the Window:
+
+![groupDrag](https://github.com/LoGaCulture/LUTE/assets/9216959/d769f206-0f76-42d1-8059-1142bcb7bf61)
 
 # Adding Nodes to Exisiting Groups
+Groups are a great way to organise a series of Nodes on the Flow Engine Window and share data among Nodes. However, we may create an initial Group and then add new Nodes which should belong in a specific Group. To add Nodes to an exisiting Group is easy:
+
+1. Using left-click and drag use the select rect to select all the Nodes in a given Group PLUS the Node (s) you wish to add to this Group.
+2. Right-click on any of the Nodes (ideally the ungrouped Node) and select `Add Nodes To Group`.
+
+![groupAddNode](https://github.com/LoGaCulture/LUTE/assets/9216959/77afcbe3-06c8-401c-b8c5-1e3b0832d906)
+
+3. The Node is now a part of the Group.
+
+![groupNewNode](https://github.com/LoGaCulture/LUTE/assets/9216959/a24fa692-895d-42ee-842f-498b1bee5855)
 
 # Sub-Groups
