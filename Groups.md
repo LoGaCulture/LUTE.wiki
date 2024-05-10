@@ -13,7 +13,20 @@ Creating a group is a simple process:
 
 ![groupInspector](https://github.com/LoGaCulture/LUTE/assets/9216959/13eedcd4-0bc4-4d63-9328-15f4e6ad40cc)
 
-Now go through each aspect of the group inspector like you did for Nodes
+# Customising Group Name and Description
+
+
+also add a bit of info on how other properties on the group will change it
+
+# Updating Nodes in a Group
+
+# Group Context Menu Items
+
+## Ungrouping Groups
+
+### Ungrouping Individual Nodes
+
+##Duplicating Groups
 
 
 # Adding Nodes to Exisiting Groups
