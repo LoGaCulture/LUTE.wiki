@@ -47,7 +47,8 @@ Upon right-clicking a Group, we are offered two options:
 ## Ungrouping Groups
 Ungrouping an entire Group will remove all of the Nodes from that Group and reset their parameters back (i.e., remove any relation they had to the Group).
 
-[show before/after]
+![groupUngroupSelect](https://github.com/LoGaCulture/LUTE/assets/9216959/1f820d8a-01ce-47e5-9e17-c66eece39a0a)
+![groupUngrouped](https://github.com/LoGaCulture/LUTE/assets/9216959/e83455ac-8aba-41fc-a718-a75870a5808d)
 
 ### Ungrouping Individual Nodes
 Sometimes we may want to remove a Node from a specific Group, to do so:
@@ -73,7 +74,9 @@ We often find ourselves with rather complex experiences which are comprised of m
 
 ![groupDrag](https://github.com/LoGaCulture/LUTE/assets/9216959/d769f206-0f76-42d1-8059-1142bcb7bf61)
 
-4. Select the name toolbar button to maximise the Group again:![groupsMinMax](https://github.com/LoGaCulture/LUTE/assets/9216959/051b1ea6-4152-4906-881a-3873999701d6)
+4. Select the name toolbar button to maximise the Group again:
+
+![groupsMinMax](https://github.com/LoGaCulture/LUTE/assets/9216959/c523e389-5318-4574-ac2a-92f2641696c8)
 
 # Adding Nodes to Exisiting Groups
 Groups are a great way to organise a series of Nodes on the Flow Engine Window and share data among Nodes. However, we may create an initial Group and then add new Nodes which should belong in a specific Group. To add Nodes to an exisiting Group is easy:
