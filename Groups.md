@@ -86,3 +86,18 @@ Groups are a great way to organise a series of Nodes on the Flow Engine Window a
 ![groupNewNode](https://github.com/LoGaCulture/LUTE/assets/9216959/a24fa692-895d-42ee-842f-498b1bee5855)
 
 # Sub-Groups
+When Nodes are a part of a Group, we often find that we want to group Nodes into sub-groups in a specific Group for readability and to help split logic into coherent groups. This is a great way to split conversations up into Groups or show how branching narratives work. To create sub-groups:
+
+1. Ensure you have a Group that has at least 3 or more Nodes in.
+2. Use left-click and drag with select rect to choose the Nodes in that group you wish to add to a sub group.
+3. Right-click any of the chosen Nodes and select `Add to Inner Group`:
+
+![groupInnerGroup](https://github.com/LoGaCulture/LUTE/assets/9216959/27280d62-ff14-4405-96a4-6938362f7755)
+
+4. The selected Node will now be a part of a new sub-group contained in the original Group (it is a good idea to name and describe this new Group now):
+
+![groupInnerGroups](https://github.com/LoGaCulture/LUTE/assets/9216959/208b01b0-4632-4639-bdbd-15f5a6d4ab74)
+
+5. You can minimise sub-groups to help with readability:
+
+![groupInnerMin](https://github.com/LoGaCulture/LUTE/assets/9216959/c4184338-20ee-43a5-949b-fb6c29e508e3)
