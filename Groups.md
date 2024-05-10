@@ -26,8 +26,9 @@ also add a bit of info on how other properties on the group will change it
 
 ### Ungrouping Individual Nodes
 
-##Duplicating Groups
+## Duplicating Groups
 
+## Minimising Groups
 
 # Adding Nodes to Exisiting Groups
 
