@@ -73,9 +73,7 @@ We often find ourselves with rather complex experiences which are comprised of m
 
 ![groupDrag](https://github.com/LoGaCulture/LUTE/assets/9216959/d769f206-0f76-42d1-8059-1142bcb7bf61)
 
-4. Select the name toolbar button to maximise the Group again:
-
-![groupsMinMax](https://github.com/LoGaCulture/LUTE/assets/9216959/051b1ea6-4152-4906-881a-3873999701d6)
+4. Select the name toolbar button to maximise the Group again:![groupsMinMax](https://github.com/LoGaCulture/LUTE/assets/9216959/051b1ea6-4152-4906-881a-3873999701d6)
 
 # Adding Nodes to Exisiting Groups
 Groups are a great way to organise a series of Nodes on the Flow Engine Window and share data among Nodes. However, we may create an initial Group and then add new Nodes which should belong in a specific Group. To add Nodes to an exisiting Group is easy:
