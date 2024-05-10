@@ -1,1 +1,43 @@
-How to use the AR features
+# Built in XR features.
+
+Currently, LUTE has a number of XR orders available for people to use. 
+
+# Toggling XR on and off
+
+To start off, if you want to open up the phone camera and start using XR, you will need to use the `Toggle XR` order. This automatically initialises the XR system and opens up the camera.
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/af7c060c-10ee-4393-b625-d4825ce93eb5)
+
+# Image Detection and Tracking
+
+One of the most popular uses of AR on a phone is detecting an image and tracking it - LUTE has an order built in for that. 
+The `Track Image` order consists of a list of images to be detected:
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/73a684e7-f09a-4b7d-b049-7084a9f5ffad)
+
+Once you add an image with the plus symbol, you have a number of options to fill in:
+* The texture of the image you want to track;
+* A name of the XR object so you can reference it in other orders;
+* The physical width of the actual image, as the computer vision algorithm used needs it;
+* The position the provided game object should be spawned at as an offset from the centre of the image; and
+* The object you want to spawn on top of the image - this can range from a simple overlay image to a 3D object and more.
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/1bb2ae77-4770-4700-8880-0bb41c35be5f)
+
+
+***!!Important information regarding the tracking image!!***
+
+The order uses the unity `ReferenceImageLibrary` in the background, and adds the images during runtime. This could potentially lead to an instance where your image doesn't have enough features for the computer vision algorithms to work, in which case it would silently not work and you will be left wondering why. For this, ensure the images you decide to use have enough features. Google provides a list of best practices in creating image markers [here](https://developers.google.com/ar/develop/augmented-images#best_practices), and [here](https://pictarize.com/image-analyzer/) is a tool that you can use to check how unique the image you have chosen is. Keep in mind, the features detected by the webpage might not be the same as the ones by Unity, but it can be used as a guide. For example, here are two images, one bad, and one good:
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/a72047ea-cffb-4d72-a17c-7eea88b0e5cd)
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/a3684adb-15dd-4ad9-beef-78c35529cb7d)
+
+***Another very important thing***
+For the script to be able to access the images during runtime, each image needs to have the `Read/Write` flag set in the Import Settings:
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/4460dba3-8a0e-40c4-8900-b6b5cc69db73)
+
+If you have followed the two important things, you should now be able to use the order and it should track the image once detected, putting the 3D object on top of it. Keep in mind that the way the algorithm works, the more images you have, the more computation needs to be done on each frame, thus slowing down the app - don't use too many images, and test often.
+
+
+
