@@ -26,7 +26,7 @@ You can also change the tint for the Group in the Inspector to make it unique am
 
 N.B: Names are shown in drop downs for selecting in various other parts of LUTE, as such you may wish to name them using categories. Placing a '/' in a Group name will result in dropdowns collecting things into categories.
 
-In the Group Inpsector you can also change 'Target Unlock Node' (see [[Unlocking_Nodes_Groups]]) and set a [[Locations]] for the Group as well as set an Event Handler for the Group (see [[Nodes]]).
+In the Group Inpsector you can also change 'Target Unlock Node' (see [[Unlocking_Nodes]]) and set a [Location](Maps_Locations) for the Group as well as set an Event Handler for the Group (see [[Nodes]]).
 
 # Updating Nodes in a Group
 
