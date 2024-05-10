@@ -29,6 +29,15 @@ N.B: Names are shown in drop downs for selecting in various other parts of LUTE,
 In the Group Inpsector you can also change 'Target Unlock Node' (see [[Unlocking_Nodes]]) and set a [Location](Maps_Locations) for the Group as well as set an Event Handler for the Group (see [[Nodes]]).
 
 # Updating Nodes in a Group
+One of the most powerful aspects of Groups is the ability to apply settings to all the Nodes in a given Group. This is useful for when Nodes share the same location or require the same Condition Check Order before they can execute; it is also useful for setting the Event Handler of all the Nodes in one place rather than on individual Nodes.
+
+If you wish to apply the settings and parameters of a given Group to all the Nodes of that Group, simply: 
+
+1. Select the Group you wish to change.
+2. Select the `Update nodes in group` toggle.
+3. In this section of the Group Inspector you can also remove, delete and select specific Nodes in the Group (this is also possible using context menus on the Flow Engine Window - see below).
+
+![groupNodeUpdate](https://github.com/LoGaCulture/LUTE/assets/9216959/2bc28cc5-a426-4eba-a480-92d77066d4c8)
 
 # Group Context Menu Items
 
