@@ -28,7 +28,7 @@ also add a bit of info on how other properties on the group will change it
 
 ## Duplicating Groups
 
-## Minimising Groups
+# Minimising Groups
 
 # Adding Nodes to Exisiting Groups
 
