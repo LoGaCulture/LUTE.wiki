@@ -14,9 +14,19 @@ Creating a group is a simple process:
 ![groupInspector](https://github.com/LoGaCulture/LUTE/assets/9216959/13eedcd4-0bc4-4d63-9328-15f4e6ad40cc)
 
 # Customising Group Name and Description
+As with Nodes, it is important to name Groups in a unique fashion to ensure minimal confusion. Adding a short description of the Group is also useful when first creating a Group. The Group Inspector inherits from the Node Inpsector so changing the name and description is the same process as it was for Nodes:
 
+1. Select the chosen Group you wish to change.
+2. In the inspector window for the Group, update the name and description.
+3. Observe changes in the Flow Engine window.
 
-also add a bit of info on how other properties on the group will change it
+![groupInpsectorColour](https://github.com/LoGaCulture/LUTE/assets/9216959/2e33a63a-6f1c-48c6-9130-df500a0127ec)
+
+You can also change the tint for the Group in the Inspector to make it unique amongst other Groups (as seen above).
+
+N.B: Names are shown in drop downs for selecting in various other parts of LUTE, as such you may wish to name them using categories. Placing a '/' in a Group name will result in dropdowns collecting things into categories.
+
+In the Group Inpsector you can also change 'Target Unlock Node' (see [[Unlocking_Nodes_Groups]]) and set a [[Locations]] for the Group as well as set an Event Handler for the Group (see [[Nodes]]).
 
 # Updating Nodes in a Group
 
