@@ -4,8 +4,22 @@ In light of this, we have allowed Nodes to 'Unlock' other Nodes which essentiall
 
 This feature can also be applied to Groups where unlocking the target Node will require a certain amount of Nodes to be completed or specific Nodes to be completed within the specific 'Unlcok Group'.
 
+# Unlocking Nodes from Nodes
+
 Setting a target 'Unlock Node' is simple:
 
-[go through this step by step and show how target key node is visualised on the target unlock node - make sure the terminology is correct]
-[do the same for grouping]
-[show how this is visualised on flow engine with arrows and icons]
+1. Ensure you have a Flow Engine created, the Window open and at least two Nodes created in the Engine.
+2. Select the Node you wish to be the 'Key Node' (i.e., the Node that, when completed, will unlock another Node).
+3. In the Node Inpsector Window you should see a property named `Target Unlock Node` with a drop-down list:
+
+![targetUnlockNode](https://github.com/LoGaCulture/LUTE/assets/9216959/811ced45-38ac-4bef-a53b-f58b9db29187)
+
+4. Select the Node you wish to be unlocked from the drop-down (in this case, we only have one that we can choose from). Once selected, you will see the changes reflected on the Window where a dotted line signifies the unlocking connection and the key and padlock indicates the relationship between these two Nodes:
+
+![targetUnlockNodeWindow](https://github.com/LoGaCulture/LUTE/assets/9216959/ae77ebcc-e8b9-43f9-b4ed-08cd70e6745c)
+
+# Unlocking Nodes from Groups
+
+
+
+**_Remember, all of this can be applied to Groups so if a Group is chosen to be unlocked, all the Nodes in that Group will be unlocked._**
