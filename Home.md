@@ -25,7 +25,6 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Extended Reality](Extended_Reality)
 * [Save System](Save_System)
 * [Third-Party Support and Prerequisites](Third_Party)
-* [Glossary](Glossary)
 * [FAQ](FAQ)
 * [Versions](Versions)
 * [Changelog](Changelog)
