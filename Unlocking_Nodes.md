@@ -19,7 +19,19 @@ Setting a target 'Unlock Node' is simple:
 ![targetUnlockNodeWindow](https://github.com/LoGaCulture/LUTE/assets/9216959/ae77ebcc-e8b9-43f9-b4ed-08cd70e6745c)
 
 # Unlocking Nodes from Groups
+Applying the same logic to Groups is the same process with some additional settings:
 
+1. Ensure you have a Flow Engine and Window open with a Node and a Group created.
+2. Select the Group and navigate to the `Target Unlock Node` property and select the Node you wish to unlock:
 
+![targetUnlockGroup](https://github.com/LoGaCulture/LUTE/assets/9216959/9f58c365-b168-4c29-b72e-144957288b1c)
 
+3. As seen in the above screenshot, there are two options added: `Set Nodes to Complete` toggle and `Total Nodes to Complete`. In our scenario we have just **1** _Nodes to complete_ set which means that upon 1 or more Nodes being completed in that Group the Target Node will be unlocked.
+4. However, sometimes we desire to have certain Nodes in a group unlock another Node/Group upon their completition. We can achieve this desired behavouir by toggling the `Set Nodes to Complete` to true. When we do so, some more settings appear:
+
+![targetUnlockGroupSpecific](https://github.com/LoGaCulture/LUTE/assets/9216959/0ae71f2e-7784-49f6-b2dc-a22e4bbc551e)
+
+5. Here you can set the number of Nodes that are required to complete the Group and choose specific Nodes that require to be completed in the Group. In this scenario, _Page 1_ and _Page 3_ must be completed to unlock the target Node.
+
+# Unlocking Groups
 **_Remember, all of this can be applied to Groups so if a Group is chosen to be unlocked, all the Nodes in that Group will be unlocked._**
