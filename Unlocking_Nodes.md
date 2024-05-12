@@ -34,4 +34,4 @@ Applying the same logic to Groups is the same process with some additional setti
 5. Here you can set the number of Nodes that are required to complete the Group and choose specific Nodes that require to be completed in the Group. In this scenario, _Page 1_ and _Page 3_ must be completed to unlock the target Node.
 
 # Unlocking Groups
-**_Remember, all of this can be applied to Groups so if a Group is chosen to be unlocked, all the Nodes in that Group will be unlocked._**
+**_All of this can be applied to Groups so if a Group is chosen to be unlocked, all the Nodes in that Group will be unlocked._**
