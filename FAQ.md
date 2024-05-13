@@ -33,3 +33,14 @@ Absolutely! You can contribute by:
 3. Continue to improve our documentation on this Wiki
 4. Make games with LUTE and share them!
 5. Conduct research with LUTE and share your findings with us!
+
+## Submitting Issues
+Before submitting a new issue on GitHub:
+
+    **Search:** Check if the problem has already been reported.
+
+    **Keywords:** Use relevant keywords to refine your search.
+
+    **Review:** Look through existing issues, including closed ones.
+
+By doing this, you avoid duplicates, help streamline issue management, and save time for everyone involved. Thanks for contributing efficiently!
