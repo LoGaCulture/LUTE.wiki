@@ -36,8 +36,9 @@ Absolutely! You can contribute by:
 
 ## Submitting Issues
 Before submitting a new issue on GitHub:
-Search: Check if the problem has already been reported.
-Keywords: Use relevant keywords to refine your search.
-Review: Look through existing issues, including closed ones.
+
+* Search: Check if the problem has already been reported.
+* Keywords: Use relevant keywords to refine your search.
+* Review: Look through existing issues, including closed ones.
 
 By doing this, you avoid duplicates, help streamline issue management, and save time for everyone involved. Thanks for contributing efficiently!
