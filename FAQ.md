@@ -37,7 +37,7 @@ Absolutely! You can contribute by:
 ## Submitting Issues
 Before submitting a new issue on GitHub:
 
-    **Search:** Check if the problem has already been reported.
+    Search: Check if the problem has already been reported.
 
     **Keywords:** Use relevant keywords to refine your search.
 
