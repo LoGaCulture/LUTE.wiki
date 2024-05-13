@@ -58,6 +58,12 @@ This is the simplest way to add a 3D object to the AR feed on the phone. There a
 
 For this, you need to have created a LocationVariable in the LUTE engine beforehand, with the specified GPS coordinates you want for the object to spawn at. You then have access to that Variable in the location row, as well as the game object you want to place, and a given name to that object for later reference.
 
-#
+# Interact with XR object
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/5cac0217-bdfe-4647-b57f-1f24a40efa8a)
+
+This order waits for the user to interact with the specified XR object - if you don't provide anything else to the script, it only wait for a touch interaction, and then continues. You can provide a class that is derived from `InteractorEvent` which invokes the `onInteracted` UnityEvent when you want it. The order itself just subscribes to the event and wait for it to be invoked.
+
+You can also add any object from the scene to the `On Interaction()` list, and it will be invoked when the InteractorEvent gets finished.
 
 
