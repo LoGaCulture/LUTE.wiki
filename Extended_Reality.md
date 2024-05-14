@@ -6,7 +6,10 @@ Currently, LUTE has a number of XR orders available for people to use.
 
 To start off, if you want to open up the phone camera and start using XR, you will need to use the `Toggle XR` order. This automatically initialises the XR system and opens up the camera.
 
-![image](https://github.com/LoGaCulture/LUTE/assets/6618932/af7c060c-10ee-4393-b625-d4825ce93eb5)
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/3426fc04-fcfd-4930-b631-6fc73f20fc9b)
+
+The order itself has a toggle to enable or disable.
+It has two default prefabs for plane visualisation and point cloud visualisation, which you can look at and change to fit your needs. You can also chose if the plane detection only detects horizontal, vertical, or both kinds of planes.
 
 # Image Detection and Tracking
 
