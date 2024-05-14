@@ -17,7 +17,7 @@ Those who wish to contribute to LUTE may do so freely. Bugs, new features or sug
 * Track Issues: [Issue Tracker](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/issues)
 * Pull or Add to Source: [Pull Requests](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/pulls)
 
-# Define: Responsible Ones
+# Define: Authors
 [Dr Jack Brett](https://github.com/Jacki3) is the main author of LUTE along with [Dr Yoan-Daniel Malinov ](https://github.com/IoIoToTM).
 
 [Dr David Millard](https://www.southampton.ac.uk/people/5wzk7h/professor-david-millard) and [Dr Charlie Hargood](https://staffprofiles.bournemouth.ac.uk/display/chargood) have also supported this project as principal investigators for the two work packages related to the LoGaCulture project from Bournemouth and Southampton University
