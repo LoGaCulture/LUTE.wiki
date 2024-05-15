@@ -6,7 +6,7 @@ This page explains how to get LUTE setup within Unity.
 3. Allow the project to create and launch into Unity.
 
 # Installing LUTE from GitHub releases:
-As LUTE is currently not on the Asset Store (but will be soon!) you must download the latest release from our [GitHub page](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/releases/latest).
+As LUTE is currently not on the Asset Store (but will be soon!) you must download the latest release from our [GitHub page](https://github.com/LoGaCulture/LUTE/releases/latest).
 
 You can then either import the package in two ways:
 
