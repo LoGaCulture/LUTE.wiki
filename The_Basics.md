@@ -13,7 +13,7 @@ All of the creation takes place within the Loga Flow Engine window and you can s
 ![windowDocked](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/ddadfc09-9ffa-44d2-9548-afb551ef436b)
 
 # Examples
-When importing the LUTE plugin, a folder containing multiple examples is also included. Such examples showcase some of the core features of the system and include _Ghost Hunt_, _A Simple Walk_ and _XR Showcase_.
+When importing the LUTE plugin, a folder containing some examples is also included. Such examples showcase some of the core features of the system. To get started, we suggest checking out the 'Demo' scene (_Assets|LUTESampleExamples|Scenes|LUTEGames|Demo_). This scene offers you a base template to work from which includes all required prefabs to use all orders in LUTE. You can use this base template to load a main and pause menu to navigate your first scene.
 
 When loading examples, one should consider having the Flow Engine window open to immediately show how each example scene is constructed in the Flow Engine. Users can then enter play mode and watch each node and orde being executed as the game is played through.
 
