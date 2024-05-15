@@ -8,6 +8,8 @@ This page explains how to get LUTE setup within Unity.
 # Installing LUTE from GitHub releases:
 As LUTE is currently not on the Asset Store (but will be soon!) you must download the latest release from our [GitHub page](https://github.com/LoGaCulture/LUTE/releases/latest).
 
+Before importing the package, make sure that you have "Burst" installed in the Package Manager. You can do so by going to "Window->Package Manager", selecting "Unity Registry" on the top left corner where it says Packages, and then searching for "Burst". If it says "Install" when you select that package, please do so, otherwise, you can continue with the next step.
+
 You can then either import the package in two ways:
 
 1. Ensure that your Unity project is open and then open the LUTE .unitypackage file from your file explorer. This will show you the import dialogue box in your Unity project - go ahead and import all assets.
