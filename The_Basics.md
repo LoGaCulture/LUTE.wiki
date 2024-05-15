@@ -49,8 +49,8 @@ Creating a new scene in Unity for your first game is rather simple.
 
 6. Once you have successfully saved the scene you should now see the new scene file "demo1" in your Assets folder in the Project window, and you should also see in the Application window title that you are currently editing the scene named "demo1".
 
-# Menu: Loga > Create
-The LoGa>Create submenu offers the following items:
+# Menu: LUTE > Create
+The LUTE>Create submenu offers the following items:
 
 ![createEngineMenu](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/8789d296-78e8-40a9-ae6a-a0f2cf677c9a)
 
