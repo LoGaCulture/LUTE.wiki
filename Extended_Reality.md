@@ -6,10 +6,7 @@ Currently, LUTE has a number of XR orders available for people to use.
 
 To start off, if you want to open up the phone camera and start using XR, you will need to use the `Toggle XR` order. This automatically initialises the XR system and opens up the camera.
 
-![image](https://github.com/LoGaCulture/LUTE/assets/6618932/3426fc04-fcfd-4930-b631-6fc73f20fc9b)
-
-The order itself has a toggle to enable or disable.
-It has two default prefabs for plane visualisation and point cloud visualisation, which you can look at and change to fit your needs. You can also chose if the plane detection only detects horizontal, vertical, or both kinds of planes.
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/af7c060c-10ee-4393-b625-d4825ce93eb5)
 
 # Image Detection and Tracking
 
@@ -69,4 +66,12 @@ This order waits for the user to interact with the specified XR object - if you 
 
 You can also add any object from the scene to the `On Interaction()` list, and it will be invoked when the InteractorEvent gets finished.
 
+# Toggle Plane detection on and off
 
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/7fc4a317-ce1f-4e9a-af4f-3f9412f9ad4e)
+
+This order basically enables and disables the plane detection and the rendering of the planes.
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/3ee6c0b3-f713-4543-bc69-4f7ed0e0865d)
+
+This is an example of how the planes look in the Unity built in XR Environment.
