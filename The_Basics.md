@@ -4,7 +4,7 @@ Follow these quick steps to get started with LUTE. Once you're up and running, d
 # The Engine Window
 All of the creation takes place within the Loga Flow Engine window and you can see your game executing through each component inside this window. We suggest opening the window and keeping it docked initially:
 
-1. Open the window by selecting the item from the top context drop-down menus: `LoGa>Show Engine Menu`
+1. Open the window by selecting the item from the top context drop-down menus: `LUTE>Show Engine Menu`
 
 ![showWindowContexts](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/e6966465-e31a-4664-a7c4-c42a93b972c8)
 
