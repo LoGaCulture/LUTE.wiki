@@ -1,4 +1,4 @@
-![LUTEBanner](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/raw/assets/9216959/328c9be5-a53a-41f6-850c-28fd2ea5b9c6)
+![LUTEBanner](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/328c9be5-a53a-41f6-850c-28fd2ea5b9c6)
 
 LUTE
 ======
