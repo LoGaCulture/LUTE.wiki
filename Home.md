@@ -31,6 +31,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Changelog](Changelog)
 # Making Games with LUTE
 * [Blueprints](Blueprints)
+* [[Characters]]
 * [Feedbacks](Feedbacks)
 * [Inventory](Inventory)
 * [Achievements](Achievements)
