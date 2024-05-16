@@ -28,7 +28,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Third-Party Support and Prerequisites](Third_Party)
 * [FAQ](FAQ)
 * [Versions](Versions)
-* [Changelog](Changelog)
+* [Changelog](https://github.com/LoGaCulture/LUTE/blob/main/Assets/LUTE/Docs/changelog.txt)
 # Making Games with LUTE
 * [Blueprints](Blueprints)
 * [[Characters]]
