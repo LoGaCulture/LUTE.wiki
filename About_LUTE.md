@@ -1,7 +1,7 @@
 # Define: LUTE
 LUTE is a tool based on [Unity](https://unity.com/), enabling creative individuals to design narrative-rich, location-based experiences easily. Its node-based structure facilitates quick integration of new mechanics and components, fostering unique and diverse experiences. LUTE aims to empower storytellers interested in crafting engaging narratives at historical sites and places of heritage. It's free, open-source, and dedicated to lowering the entry barrier to game development. If you're interested in creating educational historical experiences but lack game development or coding skills, consider using LUTE.
 
-![LUTEBanner](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/d552782b-882c-4e01-90dd-ebe2924fa524)
+![LUTEBanner](https://github.com/LoGaCulture/LUTE/assets/9216959/47a5fd3d-aabf-49a2-ae16-fd000440aff0)
 
 # Define: Target Audience
 LUTE is currently geared towards Unity users familiar with game design, particularly those passionate about creating story-driven experiences. It's a great tool for crafting your first narrative-based game, with the added advantage of being able to leverage engineering knowledge to tweak it further. Think of it as a fully-fledged visual scripting engine, but without the complexity. In the future, we plan to expand the target audience to include those who may not be as technically proficient, ensuring that anyone interested in telling historical stories or creating engaging location-based games can do so easily.
