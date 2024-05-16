@@ -1,4 +1,5 @@
-![LUTEBanner](https://github.com/LoGaCulture/LUTE/assets/9216959/aae88954-dd97-4b1d-93a9-53c55af5efcc)
+![LUTE_logo](https://github.com/LoGaCulture/LUTE/assets/9216959/aa4fb764-4781-4be8-b957-cd81acf3cf3a)
+
 
 LUTE
 ======
