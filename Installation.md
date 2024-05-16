@@ -23,8 +23,9 @@ You can then either import the package in two ways:
 1. Open the Flow Engine window by selecting LoGa>Show Engine Window. This will be where all your creations take place!
 2. You should 'dock' the window for sake of clarity and convenience. Much like the other editor windows are docked, we reccomend docking it alongside the 'Console' window.
 
-![windowDocked](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/6e4222d8-c97a-4a94-94d9-c83bcd5c9d8f)
-3. In the project window, navigate to the examples folder and open the 'Avebury Example' scene (LogaExamples>Avebury>AveburyExample.unity)
+![windowDocked](https://github.com/LoGaCulture/LUTE/assets/9216959/ff65628d-ff81-4fa5-8f56-8e670ad4dbd7)
+
+3. In the project window, navigate to the examples folder and open the 'Demo' scene (LUTESampleExamples>Scenes>LUTEGames>Demo).
 4. Play the game with the window open.
 
 You can observe the tool window in real time whilst the game is playing... Have a look around and watch how the game is controlled using the Flow Engine. Try the other examples and have fun getting to know LUTE!
