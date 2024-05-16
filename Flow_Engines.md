@@ -19,7 +19,7 @@ You will need to have the Flow Engine window open to work with LUTE. First of al
 # Create a new Flow Engine
 If you have not already done so then please create a new Flow Engine for the Window to use:
 
-1. Select `Loga>Create>Engine`
+1. Select `LUTE>Create>Engine`
 2. A new 'BasicFlowEngine' Game Object should appear in the hierarchy window.
 3. If the Flow Engine window was not open or created, this will be shown.
 4. If the new Flow Engine Game Object is not selected then please select this and you will see the Flow Engine properties in the Inspector Window and the properties on the Flow Engine window:
