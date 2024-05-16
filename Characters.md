@@ -1,1 +1,1 @@
-Details on adding new characters for the purposes of dialogue and conversation trees.
+Information on creating and using characters to drive dialogue. (TBC)
