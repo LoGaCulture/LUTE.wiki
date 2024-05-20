@@ -34,7 +34,6 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [[Characters]]
 * [Achievements](Achievements)
 * [Inventory](Inventory)
-* [Feedbacks](Feedbacks)
 # Advanced LUTE Development
 * Coding Tips
 * Coding Standard
