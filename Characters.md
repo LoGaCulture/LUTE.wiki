@@ -30,3 +30,22 @@ Now we have created a new character, we can use it as a reference in a Dialogue 
 ![characterDialogueBox](https://github.com/LoGaCulture/LUTE/assets/9216959/5ae9658b-6e62-4661-b365-5763bb12481b)
 
 # Character's Portraits
+By adding one or more portrait images to a character you can assign each of these portraits when defining your Dialogue Order. This is useful for when you have one character that you wish to express multiple expressions for.
+
+Adding a portrait is simple:
+
+1. Head back to your newly created character from the earlier steps.
+2. In in Inspector, click the plis sign ('+') by the empty portrait list to create a new portrait entry.
+
+![characterNewPortrait](https://github.com/LoGaCulture/LUTE/assets/9216959/c25796dc-0b75-4027-95f9-76185dc6eb83)
+
+3. Drag or select the new portrait image this new slot. In our case, we only have one simple portrait to add for our character currently. You can also set the direction the image will face or whether the sprite should be flipped to face FRONT or REVERSED.
+4. Head back to your Dialogue Order and then select the portrait that you wish to show when using this dialogue box.
+
+![characterOrderPortrait](https://github.com/LoGaCulture/LUTE/assets/9216959/670a6f1b-b3eb-4c2c-aad9-6a86c01f3896)
+
+5. Head back into Play Mode and see the the character image next to the Dialogue text and character name.
+
+![characterPortrait](https://github.com/LoGaCulture/LUTE/assets/9216959/320f21ce-f797-47a9-a9f7-a14d2f0c9bcf)
+
+This is just a very simple example of characters in the LUTE system - you can get a bit more in depth with this if you wish!
