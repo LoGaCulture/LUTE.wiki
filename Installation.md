@@ -1,18 +1,15 @@
 This page explains how to get LUTE setup within Unity.
 
 # Installing LUTE Prerequisites:
-1. Install the latest version of [Unity 3D](https://unity.com/download) for your chosen platform.
-2. Open Unity via the Unity Hub and create a new project (either 2D or 3D will work depending on what style of experience you wish to create.
+1. Install the latest version of [Unity 3D](https://unity.com/download) for your chosen platform or anything after 2022.
+2. Open Unity via the Unity Hub and create a new project (please choose a template which uses the Universal Pipeline Renderer - URP).
+
+![URPinstall](https://github.com/LoGaCulture/LUTE/assets/9216959/f71e12dc-6a21-4437-a18e-cfdce6377fe5)
+
 3. Allow the project to create and launch into Unity.
 
 # Installing LUTE from GitHub releases:
 As LUTE is currently not on the Asset Store (but will be soon!) you must download the latest release from our [GitHub page](https://github.com/LoGaCulture/LUTE/releases/latest).
-
-## Ensuring Dependencies are Installed
-**Before importing the package**, make sure that you have "Burst" installed in the `Package Manager`. You can do so by going to `Window->Package Manager`, selecting "Unity Registry" on the top left corner where it says Packages, and then searching for "Burst". If it says "Install" when you select that package, please do so, otherwise, you can continue with the next step (in our case, we have the package installed already so we see the option to remove).
-
-![burstpackagemenu](https://github.com/LoGaCulture/LUTE/assets/9216959/c5f327e3-81f6-489b-86f1-a80911a4ed52)
-![burstpackagewindow](https://github.com/LoGaCulture/LUTE/assets/9216959/cf9f0a10-3965-44b8-90f6-0b01549d9b45)
 
 You can then either import the package in two ways:
 
