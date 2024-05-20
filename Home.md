@@ -33,7 +33,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Blueprints](Blueprints)
 * [[Characters]]
 * [Achievements](Achievements)
-* [Inventory](Inventory)
+* [Inventories](Inventory)
 # Advanced LUTE Development
 * Coding Tips
 * Coding Standard
