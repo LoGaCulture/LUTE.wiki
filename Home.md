@@ -45,4 +45,4 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * Customising Prefabs and Exisiting Scripts
 # LUTE Cookbook
 * [Using the Cookbook](Cookbook)
-* [Example One: Ghost Hunt](Cookbook)
+* [Example One: Find The Rock](Find_the_Rock_Game)
