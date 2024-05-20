@@ -2,7 +2,7 @@ This page explains how to get LUTE setup within Unity.
 
 # Installing LUTE Prerequisites:
 1. Install the latest version of [Unity 3D](https://unity.com/download) for your chosen platform or anything after 2022.
-2. Open Unity via the Unity Hub and create a new project (please choose a template which uses the Universal Pipeline Renderer - URP).
+2. Open Unity via the Unity Hub and create a new project (please choose a template which uses the Universal Render Pipeline - URP).
 
 ![URPinstall](https://github.com/LoGaCulture/LUTE/assets/9216959/f71e12dc-6a21-4437-a18e-cfdce6377fe5)
 
