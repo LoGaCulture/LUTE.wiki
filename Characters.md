@@ -17,7 +17,16 @@ Adding characters to your project is easy, simply:
 4. You can then change various other properties on the character object inspector and for now we will skip over the portratit properties.
 
 # Using Characters in Dialogue
+Now we have created a new character, we can use it as a reference in a Dialogue Order:
+
+1. Create a new Node on your Flow Engine window. Ensure that the new Node will execute when the game starts using the 'Activate By' property.
+2. Add a 'Dialogue' Order to this new Node.
+3. Assign the new character to your Dialogue and then fill in some sample text.
+
+![characterOrderInpsector](https://github.com/LoGaCulture/LUTE/assets/9216959/75ab760d-fccf-4a60-a6c5-92121a6d92a8)
+
+4. Head into 'Play Mode' and see the Dialogue pop up with the new character name/colour.
+
+![characterDialogueBox](https://github.com/LoGaCulture/LUTE/assets/9216959/5ae9658b-6e62-4661-b365-5763bb12481b)
 
 # Character's Portraits
-
-Do the fungus dance
