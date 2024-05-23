@@ -79,7 +79,7 @@ Clicking on a a node in the engine window will show the inspector for it. Here, 
 
 ![starterNode](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/07f99996-022f-454c-88d0-d5cf7feeec90)
 
-# Adding Order
+# Adding Orders
 Adding some basic mechanics to your first game is straightforward. In essence, `nodes `drive the experiences and `orders `are the individual mechanics and components that a node will iterate through when called. The basic structure is: _Engine>Node>Orders_.
 
 A common trope you will find in narrative games is dialogue and dialogue boxes. Let's try adding this to our experience now:
