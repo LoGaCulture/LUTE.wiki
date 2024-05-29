@@ -45,4 +45,4 @@ A comprehensive list of pages is found to the right, and you can use the search 
 # LUTE Cookbook
 * [Using the Cookbook](Cookbook)
 * [A locative plane (visit 4 out of 6 nodes in any order)](Visit-X-amount-of-nodes-before-continuing)
-* [AR Interaction and placing objects]([AR Interaction and placing objects](https://github.com/LoGaCulture/LUTE/wiki/AR_Place_Object))
+* [AR Interaction and placing objects](AR Interaction and placing objects)
