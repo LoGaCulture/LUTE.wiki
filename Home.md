@@ -47,3 +47,4 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [A locative plane (visit 4 out of 6 nodes in any order)](Visit-X-amount-of-nodes-before-continuing)
 * [AR Interaction and placing objects](https://github.com/LoGaCulture/LUTE/wiki/AR-Interaction-and-placing-objects)
 * [Branching Narrative](https://github.com/LoGaCulture/LUTE/wiki/Branching-Narrative)
+* [AR Puzzles](https://github.com/LoGaCulture/LUTE/wiki/AR-Puzzles)
