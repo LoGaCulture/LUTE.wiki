@@ -1,4 +1,4 @@
-First Example: Place Googley Eyes on an object to make it talk
+# First Example: Place Googley Eyes on an object to make it talk
 
 For this, I am using the "FindTheStones_AR" blueprint - it basically is the same game as "FindTheStones", but with an added AR interaction as an example.
 
