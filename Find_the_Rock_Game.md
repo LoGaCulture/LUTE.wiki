@@ -1,4 +1,4 @@
-# First Example: Simple "Find the Rock" game
+# First Example: A locative plane (visit 4 out of 6 nodes in any order)
 
 To start off, let's try to create a simple game set in Avebury, where you have to go around to a few set of stones, each one of them telling you a story about it, and you having to decipher from the clues the "hidden" stone underground.
 
