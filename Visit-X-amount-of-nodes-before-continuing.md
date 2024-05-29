@@ -1,3 +1,5 @@
+In this example, I will be using the "FindTheStones" blueprint.
+
 In this example, we have a game where you have to visit at least 4 out of 6 marked stones on the map in order to unlock the last "secret" one. We have 6 different Nodes, each representing one stone:
 
 ![image](https://github.com/LoGaCulture/LUTE/assets/6618932/0c223234-c77a-4c03-896d-a214b25f2109)
