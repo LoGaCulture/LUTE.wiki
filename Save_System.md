@@ -13,6 +13,8 @@ The Save Menu object can be seen In the root of the hierarchy window. This objec
 
 To add a Save Menu to your game, select `LUTE > Create Save System > Save Menu`.
 
+![saveMenu](https://github.com/LoGaCulture/LUTE/assets/9216959/a52e6e04-e884-4afa-9ea4-9da2cd8d5b63)
+
 # Creating Save Points
 You can add a new save point as an `order` to any given node:
 
