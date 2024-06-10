@@ -51,6 +51,8 @@ Each Save Point can store the state of Engine variables at that point in time. Y
 
 In the example scene, the Save Data object can be seen in the root of the hierarchy window. The Engine's property contains a list of the Engine objects to be saved in this scene.
 
+![saveData](https://github.com/LoGaCulture/LUTE/assets/9216959/4b173fac-8fea-4ba9-99c7-44ebe35c4d6c)
+
 To add a Save Data object to your scene, select `LUTE > Create > Save > Save Data`. You can add as many Engines as you like to the list, but make sure that each one has a unique name or loading won’t work correctly.
 
 If you are interested in extending the save system to support saving other types of data, you can either modify or subclass the SaveData component to achieve this.
