@@ -34,6 +34,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [[Characters]]
 * [Achievements](Achievements)
 * [Inventory System](Inventory)
+* [Saving Games](Save_System)
 # Advanced LUTE Development
 * Coding Tips
 * Coding Standard
