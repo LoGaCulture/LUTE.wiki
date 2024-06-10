@@ -35,3 +35,5 @@ To do so:
 The Blueprint has now been saved as a new Engine Object (prefab) and a new context menu has been created under the Blueprint sub menu:
 
 ![blueprintNewChoice](https://github.com/LoGaCulture/LUTE/assets/9216959/9cc9ecfc-7665-4f19-963d-ae390a6b9063)
+
+**Note:** We suggest naming your Blueprint **without** using spaces and recommend using either hyphens (-), underscores (_) or CamelCase (capitalisation). 
