@@ -24,6 +24,10 @@ When you start a new game, LUTE looks for a Save Point with the `Is Start Point`
 
 **Note:** the start event handler and games being loaded from a starting point save will both execute. If you wish to use the saving sytem then we suggest to not start your game using event handlers but with the saving start points.
 
+**Note:** If you wish to start a game from a starting save point (say a main menu) but wish to load the latest save from this menu then please ensure that the `Auto Save` toggle is false otherwise the game will save this point and then load into it leading to players being stuck in a loop! Other save points should make use of the auto save feature if you wish to create a 'Checkpoint' style of saving. 
+
+![autoSave](https://github.com/LoGaCulture/LUTE/assets/9216959/34128cf7-28c4-4dc1-accc-c9b2e2c9931a)
+
 # Save Point Loaded Event Handler
 You often need to do some additional work when a saved game loads up to ensure the scene is in the correct state. E.g. The camera might need to be moved to the appropriate location or a certain music track played at this point in the game. An easy way to do this is via the Save Point Loaded event handler.
 
