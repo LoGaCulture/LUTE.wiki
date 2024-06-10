@@ -11,7 +11,7 @@ You can use the example 'SaveGame' scene to understand the system in more detail
 # Save Menu UI
 The Save Menu object can be seen In the root of the hierarchy window. This object controls the UI menu that the player uses to interact with the save system. The Save Menu is a singleton object that persists across scene loads, so you only need to add it once in the first scene of your game.
 
-To add a Save Menu to your game, select `LUTE > Create Save System > Save Menu`.
+To add a Save Menu to your game, select `LUTE > Create > Save > Save Menu`.
 
 ![saveMenu](https://github.com/LoGaCulture/LUTE/assets/9216959/a52e6e04-e884-4afa-9ea4-9da2cd8d5b63)
 
@@ -47,6 +47,6 @@ Each Save Point can store the state of Engine variables at that point in time. Y
 
 In the example scene, the Save Data object can be seen in the root of the hierarchy window. The Engine's property contains a list of the Engine objects to be saved in this scene.
 
-To add a Save Data object to your scene, select `LUTE > Create > Save System > Save Data`. You can add as many Engines as you like to the list, but make sure that each one has a unique name or loading won’t work correctly.
+To add a Save Data object to your scene, select `LUTE > Create > Save > Save Data`. You can add as many Engines as you like to the list, but make sure that each one has a unique name or loading won’t work correctly.
 
 If you are interested in extending the save system to support saving other types of data, you can either modify or subclass the SaveData component to achieve this.
