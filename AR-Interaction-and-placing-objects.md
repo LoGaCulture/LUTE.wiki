@@ -25,3 +25,17 @@ You have to give the object name that you gave when placing the object, and with
 And that's basically it, you toggled the XR camera, you placed an object on a detected plane, made the user click it, and now you can continue with the dialogue that the stone would say. Don't forget to toggle the XR off at the end, so that the user can continue looking at the map.
 
 ![image](https://github.com/LoGaCulture/LUTE/assets/6618932/64cb4cf2-a84a-4d93-b7de-225d788fef9a)
+
+
+# Second Example: Using the "XRDragInteraction" to add a drag interaction to the game.
+
+If I wanted to make the game a bit more interactive in the AR mode, I could have it so when you go and put some "Googley Eyes" on the stones, you have to drag them to the correct position on the stone rather than just interact with them, and maybe scale them to fit it. To do this, there's the "XRDragInteraction" order:
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/47bd0816-50f2-49e3-9a8b-0e5e56924781)
+
+The order itself has 4 main variables. The first is the object name that the order will use, which is the same as the name you gave in the place object order.
+
+![image](https://github.com/LoGaCulture/LUTE/assets/6618932/80a9ba80-dc1f-40e8-a373-979731043d22)
+
+
+
