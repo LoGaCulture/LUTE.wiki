@@ -49,3 +49,4 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [AR Interaction and placing objects](https://github.com/LoGaCulture/LUTE/wiki/AR-Interaction-and-placing-objects)
 * [Branching Narrative](https://github.com/LoGaCulture/LUTE/wiki/Branching-Narrative)
 * [AR Puzzles](https://github.com/LoGaCulture/LUTE/wiki/AR-Puzzles)
+* [Inventory Use](https://github.com/LoGaCulture/LUTE/wiki/Using-the-Inventory)
