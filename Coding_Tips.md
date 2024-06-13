@@ -16,3 +16,14 @@ public class ChoiceEditor : OrderEditor`
 The above is intended to be implemented to customise inspector properties for Orders but this process can be applied to other aspects. For example, both `Nodes` and `Groups` editor classes have been defined in other classes to create more user friendly GUI.
 
 We provide multiple methods for creating dropdowns and grabbing properties from other classes to make creating editor code a bit easier for you; the code itself is buried quite deeply in other classes and does require some knowledge of the system - editing such methods and implementations is done at the risk of the developer.
+
+# Executing Nodes and Orders
+To execute specific Nodes and the consequent Orders found on them, you first need to have a reference to a Flow Engine. The easiest way to do this would be a public Engine property: 
+
+`
+using UnityEngine;
+
+public class MyComponent : public MonoBehaviour
+{
+    public BasicFlowEngine flowEngine;
+}`
