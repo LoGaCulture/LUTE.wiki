@@ -9,8 +9,10 @@ The `Editor` class provides methods that can overrided and allow the inspector t
 
 Typically, to write your own editor scripts for **Orders** this convention is suitable:
 
-`[CustomEditor(typeof(Choice))]
-public class ChoiceEditor : OrderEditor`
+```
+[CustomEditor(typeof(Choice))]
+public class ChoiceEditor : OrderEditor
+```
 
 ## Wider Application
 The above is intended to be implemented to customise inspector properties for Orders but this process can be applied to other aspects. For example, both `Nodes` and `Groups` editor classes have been defined in other classes to create more user friendly GUI.
