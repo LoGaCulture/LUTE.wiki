@@ -10,7 +10,7 @@ LUTE empowers you to create story-driven, location-based XR games focused on cul
 
 We offer a library of learning materials here which is currently being written.
 
-A comprehensive list of pages is found to the right, and you can use the search function within this guide [here](https://github.com/search?q=repo%3AIoIoToTM%2FLoGaCulture-Authorship-Tool+&type=wikis).
+A comprehensive list of pages is found to the right, and you can use the search function within this guide [here](https://github.com/search?q=repo%3ALoGaCulture%2FLUTE&type=wikis).
 
 # Getting Started with LUTE
 * [About LUTE](About_LUTE)
