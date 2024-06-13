@@ -37,7 +37,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Saving Games](Save_System)
 # Advanced LUTE Development
 * [Coding Tips](Coding_Tips)
-* Coding Standard
+* Coding Standard(Coding_Standard)
 * Adding New Orders
 * Adding New Event Handlers
 * Adding New Variables
