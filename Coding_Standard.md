@@ -42,7 +42,7 @@ Things to note:
 
 # Contributing
 
-We welcome pull requests from everyone. By contributing to this project, you agree to abide by the [Code of Conduct](https://github.com/LoGaCulture/LUTE?tab=coc-ov-file#readme). You also agree that by submitting a pull request for this project, your contribution will be licensed under the [Open Source license] for this project.
+We welcome pull requests from everyone. By contributing to this project, you agree to abide by the [Code of Conduct](https://github.com/LoGaCulture/LUTE?tab=coc-ov-file#readme).
 
 - Fork and clone the LUTE repo.
 - Make sure the tests pass locally (see the project readme for instructions).
