@@ -17,23 +17,6 @@ When importing the LUTE plugin, a folder containing some examples is also includ
 
 When loading examples, one should consider having the Flow Engine window open to immediately show how each example scene is constructed in the Flow Engine. Users can then enter play mode and watch each node and orde being executed as the game is played through.
 
-# Playmode Tips
-It is important to note that, as with all Unity projects, you can make changes whilst the scene is running (i.e., whilst in play mode) but these changes are _ephemeral_. That is, they only last when the scene is running and will revert back to their original setting when leaving play mode.
-
-You can always save these settings by copying properties or saving them as objects while you play through the game but always remember to save your scene when in edit mode **frequently!**
-
-Working in Unity Play Mode can lead to editing objects which are then forgotten when outside of play mode. To prevent this confusion, set a clear visual tint when in Play Mode. To do this:
-
-1. Go to `Edit > Preferences (Windows) or Unity > Preferences (Mac).`
-2. Select Colors.
-
-![playModeTint](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/ee470477-e369-4a51-ac4a-8284fe89f21e)
-
-3. Choose a light-colored tint (e.g., light green).
-4. Close the window (changes are saved automatically).
-
-Now, your editor will be tinted whenever you enter Play Mode, providing a clear visual cue.
-
 # Creating your first scene
 
 Creating a new scene in Unity for your first game is rather simple.
