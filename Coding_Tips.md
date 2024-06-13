@@ -20,10 +20,53 @@ We provide multiple methods for creating dropdowns and grabbing properties from 
 # Executing Nodes and Orders
 To execute specific Nodes and the consequent Orders found on them, you first need to have a reference to a Flow Engine. The easiest way to do this would be a public Engine property: 
 
-`
-using UnityEngine;
-
-public class MyComponent : public MonoBehaviour
+```
+using UnityEngine; 
+public class MyComponent : MonoBehaviour
 {
     public BasicFlowEngine flowEngine;
-}`
+}
+```
+
+To execute a named Node in the Engine:
+```
+flowEngine.ExecuteNode("NodeName");
+```
+
+To start execution at a specific Order index:
+```
+flowEngine.ExecuteNode("NodeName", 2);
+```
+
+To tell if an Engine has any executing Nodes:
+```
+if (flowEngine.HasExecutingNodes())
+{
+	// Do something
+}
+```
+
+# Node Signals
+You can use the `NodeSignals` class to listen for events from the Node execution system.
+
+```
+public MyComponent : MonoBehaviour
+{
+    void OnEnable() 
+    {
+    	// Register as listener for Node events
+        NodeSignals.OnNodeStart+= OnNodeStart;
+    }
+
+    void OnDisable()
+    {
+    	// Unregister as listener for Node events
+        NodeSignals.OnNodeStart-= OnNodeStart;
+    }
+
+    void OnNodeStart(Node node)
+    {
+    	Debug.Log("Node started: " + node._NodeName);
+    }
+}
+```
