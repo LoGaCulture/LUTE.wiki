@@ -38,7 +38,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 # Advanced LUTE Development
 * [Coding Tips](Coding_Tips)
 * [Coding Standard](Coding_Standard)
-* Adding New Orders
+* [Adding New Orders](Adding_Orders)
 * Adding New Event Handlers
 * Adding New Variables
 * Customising Prefabs and Exisiting Scripts
