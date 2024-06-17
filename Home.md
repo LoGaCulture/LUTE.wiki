@@ -40,7 +40,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Coding Standard](Coding_Standard)
 * [Adding New Orders](Adding_Orders)
 * [Adding New Event Handlers](New_Event_Handlers)
-* Adding New Variables
+* [Adding New Variables](New_Variables)
 * Customising Prefabs and Exisiting Scripts
 # LUTE Cookbook
 * [Using the Cookbook](Cookbook)
