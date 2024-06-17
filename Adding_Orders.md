@@ -11,7 +11,7 @@ Upon creating a new Order, you can enter a category, name and description for th
 
 Upon opening up this new Order, your file will look similar to this (minus some possible comments for ease of use):
 
-```
+```c#
 using UnityEngine;
 
 [OrderInfo("Other",
@@ -71,7 +71,7 @@ public class ExampleOrder : Order
 ## Data
 As mentioned in [[Coding_Standard]] it is suggested to use protected parameters which are serialised to allow for accesibility across multiple files. Additionally, tooltips are recommended to help others understand what specific parameters are used for. For example:
 
-```
+```c#
 [Tooltip("This is a tooltip of an example integer to be used in this order.")]
 [SerializeField] protected int exampleInt;
 ```
