@@ -9,7 +9,7 @@ The `Editor` class provides methods that can overrided and allow the inspector t
 
 Typically, to write your own editor scripts for **Orders** this convention is suitable:
 
-```
+```c#
 [CustomEditor(typeof(Choice))]
 public class ChoiceEditor : OrderEditor
 ```
@@ -22,7 +22,7 @@ We provide multiple methods for creating dropdowns and grabbing properties from 
 # Executing Nodes and Orders
 To execute specific Nodes and the consequent Orders found on them, you first need to have a reference to a Flow Engine. The easiest way to do this would be a public Engine property: 
 
-```
+```c#
 using UnityEngine; 
 public class MyComponent : MonoBehaviour
 {
@@ -31,17 +31,17 @@ public class MyComponent : MonoBehaviour
 ```
 
 To execute a named Node in the Engine:
-```
+```c#
 flowEngine.ExecuteNode("NodeName");
 ```
 
 To start execution at a specific Order index:
-```
+```c#
 flowEngine.ExecuteNode("NodeName", 2);
 ```
 
 To tell if an Engine has any executing Nodes:
-```
+```c#
 if (flowEngine.HasExecutingNodes())
 {
 	// Do something
@@ -51,7 +51,7 @@ if (flowEngine.HasExecutingNodes())
 # Node Signals
 You can use the `NodeSignals` class to listen for events from the Node execution system.
 
-```
+```c#
 public MyComponent : MonoBehaviour
 {
     void OnEnable() 
