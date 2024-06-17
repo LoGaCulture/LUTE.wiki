@@ -2,7 +2,7 @@ Event Handlers are methods which inform Nodes and behaviours when to execute. We
 
 Since they are a `MonoBehaviour`, they can utilise existing Unity messages or your own game systems. Some use Update to check conditions, then call `ExecuteNode`. We can understand this further by breaking down the `GameStarted` Event Handler class:
 
-```
+```c#
 using System.Collections;
 using UnityEngine;
 
@@ -55,7 +55,7 @@ As with any MonoBehaviour, fields marked with public or [SerializeField] will be
 
 For custom variables, use type-specific data structures like IntegerData to allow setting a local value or selecting a compatible variable. When a specific variable type is required, use a Variable field with a VariableProperty attribute to display only compatible variables, such as:
 
-```
+```c#
 [VariableProperty(typeof(BooleanVariable), typeof(IntegerVariable))]
 [SerializeField] protected Variable outValue;
 ```
