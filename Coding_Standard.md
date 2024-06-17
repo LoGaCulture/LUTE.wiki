@@ -1,7 +1,7 @@
 The LUTE coding standard is meticulously crafted to ensure that the source code is both comprehensible for users and straightforward for contributors to maintain.
 
 # Typical Class Layout
-```
+```c#
 using UnityEngine;
 
     /// <summary>
