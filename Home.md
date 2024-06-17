@@ -41,7 +41,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Adding New Orders](Adding_Orders)
 * [Adding New Event Handlers](New_Event_Handlers)
 * [Adding New Variables](New_Variables)
-* Customising Prefabs and Exisiting Scripts
+* [Customising Prefabs and Exisiting Scripts](New_Prefabs)
 # LUTE Cookbook
 * [Using the Cookbook](Cookbook)
 * [A locative plane (visit 4 out of 6 nodes in any order)](Visit-X-amount-of-nodes-before-continuing)
