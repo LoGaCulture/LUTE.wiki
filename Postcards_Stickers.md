@@ -67,7 +67,3 @@ When Postcard achievements have been implemented the logic for determining wheth
 The Sticker menu class handles logic related to creating the menu which contains buttons that will load postcards (if any have been saved). The main method of this class will gather any saved postcards from the main Flow Engine, create a series of buttons and then set all relevant information (including the postcard to load) to that specific button. We have created a Carousel style menu but you could change this in any way by customising the prefab itself and/or code is required. Additionally, if you wish to modify the card and button style used in the Carousel menu then you can simply modify the `PostcardSelectButton` prefab (which uses a title, description and image based on the postcard it will load).
 
 ![postcardMenu](https://github.com/LoGaCulture/LUTE/assets/9216959/fb03cf42-e375-4d25-b8fd-90df36d68826)
-
-# Sticker Items
-
-The above outlines how Postcards and Stickers work but we have not divulged into how one actually places stickers onto either an existing or new postcard! To keep things within the LUTE and Inventory system workflow, we have created a specific type of Item called a `Sticker Item`.
