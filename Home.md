@@ -35,6 +35,8 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Achievements](Achievements)
 * [Inventory System](Inventory)
 * [Saving Games](Save_System)
+## Custom Features
+* [Postcards and Stickers](Postcards_Stickers)
 # Advanced LUTE Development
 * [Coding Tips](Coding_Tips)
 * [Coding Standard](Coding_Standard)
