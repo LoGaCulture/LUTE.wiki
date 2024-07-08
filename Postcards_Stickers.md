@@ -2,8 +2,44 @@ This page is dedicated to a specific feature requested by a user of LUTE who wis
 
 Below is a small outline and guide on how to use this specific mechanic within LUTE.
 
-# Key Features
+# Core Logic
+The example scene which is found in `LUTESampleExamples>Scenes>LUTEGames>Stickers>StickerBasics` contains the main elements of the Postcard/Sticker mechanic. The Flow Engine uses the basic example scene but includes two additional Nodes that create a button to show the Postcard Loading Menu and adds two Sticker Items to player inventory. The Inventory Items can be 'persistent' which allows designers to add items such as Stickers and ensures that players will always have these items unlocked througout multiple plays.
 
+When entering play mode, the items are added to our inventory:
+
+![sitckerInventory](https://github.com/LoGaCulture/LUTE/assets/9216959/955e48a6-afff-4017-9802-68069fba3762)
+
+When we use an item without having any postcards open, a new postcard will be created with the Sticker that was chosen placed in the middle of the card. This sticker can be moved, scaled or rotated within the bounds on the postcard. If you carry out the same process when a postcard is open then that sticker will be placed on the open sticker:
+
+![postcardNewSticker](https://github.com/LoGaCulture/LUTE/assets/9216959/7696c48c-d8b3-45f1-9949-61d46abb0a71)
+
+You can 'Flip' the postcard and edit the relevant information on the back of the postcard. You can change the title, description and the author of the postcard. 
+
+![postcardButtons](https://github.com/LoGaCulture/LUTE/assets/9216959/09118d57-d59b-4864-be20-4509085a627f)
+
+When you are happy with your design, you can submit this which will save the postcard that can be then be loaded using the postcard selector menu. Alternatively, you can 'Discard' the postcard which will simply clear the postcard of any information to be used as a new postcard in the future.
+
+## Creating new Sticker Items
+Creating a new Sticker Item is easy. Simply navigate to: `LUTESampleExamples>Scenes>LUTEGames>Stickers>Resources>Items`. There are two included examples. We suggest duplicating the 'SampleSticker' object and then modifying that object. The items inherit from the base items but only makes use of a few properties:
+
+- Item ID (which should be the same as the name of the sticker object)
+- Item Name: the name you wish the sticker to be
+- Short and Long Description: these are used to be displayed in the inventory
+- The Image Icon: the actual image to be displayed in the inventory and on any postcards
+- The Used Sound: what sound will be played when placing this sticker (or use the feedback included on the sticker object is preferred)
+- The Sticker Type: what category will this sticker be contained in (used alongside the achievement system). You can add additional Sticker Types in the StickerManager class:
+
+```
+public class StickerManager : MonoBehaviour
+{
+    public enum StickerType
+    {
+        None,
+        Animal,
+        Nature
+    }
+```
+# Key Features
 There are some key classes of the Postcard example scene which can be found in `LUTESampleExamples>Scenes>LUTEGames>Stickers>StickerBasics`. This includes the main Postcard and Sticker class as well as two manager classes that handle the Postcard UI and systems.
 
 ## Postcard.cs
@@ -35,4 +71,3 @@ The Sticker menu class handles logic related to creating the menu which contains
 # Sticker Items
 
 The above outlines how Postcards and Stickers work but we have not divulged into how one actually places stickers onto either an existing or new postcard! To keep things within the LUTE and Inventory system workflow, we have created a specific type of Item called a `Sticker Item`.
-
