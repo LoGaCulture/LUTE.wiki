@@ -67,3 +67,42 @@ When Postcard achievements have been implemented the logic for determining wheth
 The Sticker menu class handles logic related to creating the menu which contains buttons that will load postcards (if any have been saved). The main method of this class will gather any saved postcards from the main Flow Engine, create a series of buttons and then set all relevant information (including the postcard to load) to that specific button. We have created a Carousel style menu but you could change this in any way by customising the prefab itself and/or code is required. Additionally, if you wish to modify the card and button style used in the Carousel menu then you can simply modify the `PostcardSelectButton` prefab (which uses a title, description and image based on the postcard it will load).
 
 ![postcardMenu](https://github.com/LoGaCulture/LUTE/assets/9216959/fb03cf42-e375-4d25-b8fd-90df36d68826)
+
+# Postcard Achievements
+Adding achievements for creating specific Postcards is implementable by creating a `PostcardAchievementList` scriptable object. This list can be found in the root of the Stickers example or can be created by navigating to 'Assets>Create>LUTE>PostcardAchievementList'. 
+
+![postcardMenuButton](https://github.com/user-attachments/assets/b137b664-b4f4-4260-94b0-ec1a76c58c17)
+
+The list inherits from the base of the original `AchievementList` so you can use this list to define normal achievements and Postcard Achievements too. A Postcard Achievement inherits from the base Achievement class and therefore you can define it in the same fashion. The key difference is the added 'Postcard Achievement Rules'. 
+
+![postcardRules](https://github.com/user-attachments/assets/306562d3-7092-4cfe-9f73-9a4404f798e7)
+
+## Postcard Achievement Rules
+Each Postcard Achievement is defined by a set of rules and can have any number of these rules in any combination. Rules are defined by:
+
+- Total Stickers Required 
+- The type that these stickers need to be
+
+For example, a simple achievement may require 3 stickers to be placed onto a postcard of any type. A more complex achievement could be comprised of 2 rulesets:
+
+- Place 1 sticker of 'Animal' type
+- Place 2 stickers of 'Nature' type
+- etc.
+
+Postcard Achievements also have additional unlocking capacities when such an achievement has been completed. This includes:
+
+- Unlocking more sticker items
+- Custom events which are driven by exisiting game objects in the scene
+
+Feedback is also played when the achievement is unlocked. This can be defined on the Postcard object itself rather than the achievement rules. We have provided some simple examples in the demo scene but you can expand and get creative!
+
+**Note:** if you have two achievements that share the same rules (for example, place 3 stickers of any type and place 3 nature stickers), if the player decides to place 3 nature stickers then this will technically count as the same achievement; in this scenario, we unlock the achievement that comes first and players can unlock the next achievement by resubmitting the same postcard. 
+
+## Achievement Menu and Rules
+If you use the achievement menu in your game to show achievements then you do not need to do much when migrating to new Postcard Achievement System. Simply navigate to the 'AchievementCanvas' object and replace the 'Achievement List' property with the Postcard Achievement List:
+
+![postcardAchievementCanvas](https://github.com/user-attachments/assets/4925a640-a236-4a33-a6e7-d1c992486fe2)
+
+The same can be applied to Achievement Rules, just navigate to the object where the Achievement Rules are contained and update the property field for the Achievement List to the new Postcard Achievement list you have created:
+
+![postcardAchievementRules](https://github.com/user-attachments/assets/b4cdb103-6fd0-49be-a841-e1644b5d3a20)
