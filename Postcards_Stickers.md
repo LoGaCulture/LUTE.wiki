@@ -96,6 +96,8 @@ Postcard Achievements also have additional unlocking capacities when such an ach
 
 Feedback is also played when the achievement is unlocked. This can be defined on the Postcard object itself rather than the achievement rules. We have provided some simple examples in the demo scene but you can expand and get creative!
 
+![postcardUnlockFeedback](https://github.com/user-attachments/assets/a6fd8224-b63a-45e0-b1dc-fb25efc25fbc)
+
 **Note:** if you have two achievements that share the same rules (for example, place 3 stickers of any type and place 3 nature stickers), if the player decides to place 3 nature stickers then this will technically count as the same achievement; in this scenario, we unlock the achievement that comes first and players can unlock the next achievement by resubmitting the same postcard. 
 
 ## Achievement Menu and Rules
