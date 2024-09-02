@@ -17,6 +17,6 @@ Hiding locations work exactly the same as revealing them - simply use the `Hide 
 ## Working with the save-system
 Crucially, these locations that are hidden or revealed at runtime may change during the course of gameplay and could potentially be reset on multiple plays. Whilst we work to ensure that locations are persistence and work with the save system (so once they are hidden this is serialised and then loaded back on the application starting), we suggest using the built-in save system and event handlers to ensure that when a specific aspect of your experience is loaded, the correct locations are shown/hidden.
 
-Simply have a Node in your Flow Engine which handles showing or hiding specific locations when certain save points are loaded (see the Saving page) for more information.
+Simply have a Node in your Flow Engine which handles showing or hiding specific locations when certain save points are loaded (see the [[Save_System]] page) for more information.
 
 ![savePointStartLoaded](https://github.com/user-attachments/assets/a2540163-b041-4f60-a388-d41fb4291f40)
