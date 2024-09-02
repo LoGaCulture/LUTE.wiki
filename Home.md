@@ -37,6 +37,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Saving Games](Save_System)
 ## Custom Features
 * [Postcards and Stickers](Postcards_Stickers)
+* [Revealing and Hiding Locations](LocationRevealing)
 # Advanced LUTE Development
 * [Coding Tips](Coding_Tips)
 * [Coding Standard](Coding_Standard)
