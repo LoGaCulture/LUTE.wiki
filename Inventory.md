@@ -24,9 +24,12 @@ Adding [[Items]] to Inventories is simple using the `AddItem` Order. Simply:
 1. Create a new Node with the starting activation property.
 2. Add the `Add Item` Order to your new Node.
 
-![inventoryItemOrder](https://github.com/LoGaCulture/LUTE/assets/9216959/69402c5f-e416-4304-bd8d-766f572d57b6)
+![addItemNew](https://github.com/user-attachments/assets/3a10619c-df54-4aa5-b47f-b904c855b716)
 
 3. Select an Item (these are contained in the project as scriptable objects rather than in the scene itself), the total amount you wish to add and if you wish to any [[Feedbacks]] upon the player receiving the item.
+
+## Persistent Items
+Items can be saved to your save files and are therefore persistent during mulitple play sessions. You can tick the checkmark on the Order to ensure that item will not be reset on reloading into the game as well ensuring that the item does not get added if it is already included in the inventory (which may be quite often if the items are persistent).
 
 # Using Inventories in Condition Checks
 In some experiences, you may wish to check if the player has collected a specific item and execute certain behaviours depending on whether they have or not. 
