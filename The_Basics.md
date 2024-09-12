@@ -6,11 +6,11 @@ All of the creation takes place within the Loga Flow Engine window and you can s
 
 1. Open the window by selecting the item from the top context drop-down menus: `LUTE>Show Engine Menu`
 
-![showWindowContexts](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/e6966465-e31a-4664-a7c4-c42a93b972c8)
+![showWindowContexts](https://github.com/user-attachments/assets/8ab477f4-a60b-4f57-90b5-5bed6aaa58a0)
 
 2. Drag-and drop the window to the location you wish to dock it:
 
-![windowDocked](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/ddadfc09-9ffa-44d2-9548-afb551ef436b)
+![windowDocked](https://github.com/user-attachments/assets/60536c8a-ff85-4634-b9b1-5303724293d4)
 
 # Examples
 When importing the LUTE plugin, a folder containing some examples is also included. Such examples showcase some of the core features of the system. To get started, we suggest checking out the 'Demo' scene (_Assets|LUTESampleExamples|Scenes|LUTEGames|Demo_). This scene offers you a base template to work from which includes all required prefabs to use all orders in LUTE. You can use this base template to load a main and pause menu to navigate your first scene.
@@ -35,7 +35,7 @@ Creating a new scene in Unity for your first game is rather simple.
 # Menu: LUTE > Create
 The LUTE>Create submenu offers the following items:
 
-![createEngineMenu](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/8789d296-78e8-40a9-ae6a-a0f2cf677c9a)
+![createEngineMenu](https://github.com/user-attachments/assets/bb1471aa-5b64-4115-814f-3871b0a37fc5)
 
 1. Create an empty engine
 2. Create an engine with blueprint or add a blueprint to an exisiting engine
@@ -48,7 +48,7 @@ To create a LUTE Flow Engine:
 3. If the Flow Engine window was not open or created, this will be shown.
 4. If the new Flow Engine Game Object is not selected then please select this and you will see the Flow Engine properties in the Inspector Window and the properties on the Flow Engine window:
 
-![emptyEngine](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/89eff296-fb9c-40b9-acb2-6ab86e0873fb)
+![emptyEngine](https://github.com/user-attachments/assets/1935966e-5384-48c9-a685-ec176aca0732)
 
 5. As visible, when a new Engine is created a single command Node is created named 'Node' which has the `Game Started` Event Handler attached (meaning it will start when the game enters **Play Mode**).
 
@@ -60,7 +60,7 @@ Clicking on a a node in the engine window will show the inspector for it. Here, 
 1. Create a new LoGa Engine and then click the basic starting node
 2. When shown the inspector for the node, update its name, description and colour (tint)
 
-![starterNode](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/07f99996-022f-454c-88d0-d5cf7feeec90)
+![starterNode](https://github.com/user-attachments/assets/7ba2c962-62a7-4576-8d77-f00ce25b3293)
 
 # Adding Orders
 Adding some basic mechanics to your first game is straightforward. In essence, `nodes `drive the experiences and `orders `are the individual mechanics and components that a node will iterate through when called. The basic structure is: _Engine>Node>Orders_.
@@ -71,15 +71,15 @@ A common trope you will find in narrative games is dialogue and dialogue boxes. 
 2. Click on the 'Plus' icon to show the order menu. This menu contains all possible orders that you can add to nodes (developers can add more orders with ease - see [page on custom orders]. You can search this menu for easier navigation.
 3. Choose `Narrative>Dialogue`:
 
-![dialogueBox](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/cb300822-48d5-4993-ab12-41cd2a872300)
+![dialogueBox](https://github.com/user-attachments/assets/16136fef-cabd-416f-88c0-7ec74f12c65c)
 
 4. In the inspector window you should see more details to add information about your dialogue order:
 
-![dialogueEditor](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/1c8700d7-1bfe-476b-8f7b-bc77ff02892c)
+![dialogueEditor](https://github.com/user-attachments/assets/86526449-91c2-4e95-91eb-f400529c810d)
 
 5. You can add text, change characters and more but for now we will add a simple piece of text.
 6. Run the scene and LUTE will create a dialogue window and write the text that was inputted.
 
-![dialogueExample](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/assets/9216959/81c6fd09-05da-4167-b6f3-821647e062cf)
+![dialogueExample](https://github.com/user-attachments/assets/b546fb13-0fb7-45be-919d-48bcc6d1ee60)
 
 You have just created your first experience using the LUTE authoring tool! Checkout further tutorials for more detailed stuff!
