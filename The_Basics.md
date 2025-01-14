@@ -2,18 +2,18 @@
 Follow these quick steps to get started with LUTE. Once you're up and running, delve deeper into LUTE's capabilities and explore the documentation available.
 
 # The Engine Window
-All of the creation takes place within the Loga Flow Engine window and you can see your game executing through each component inside this window. We suggest opening the window and keeping it docked initially:
+All of the creation takes place within the Flow Engine Window and you can see your game executing through each component inside this window. We suggest opening the window and keeping it docked initially:
 
 1. Open the window by selecting the item from the top context drop-down menus: `LUTE>Show Engine Menu`
 
-![showWindowContexts](https://github.com/user-attachments/assets/8ab477f4-a60b-4f57-90b5-5bed6aaa58a0)
+![showEngineWindow](https://github.com/user-attachments/assets/5e01f289-1a76-4a04-b97f-d73707edf5ba)
 
 2. Drag-and drop the window to the location you wish to dock it:
 
 ![windowDocked](https://github.com/user-attachments/assets/60536c8a-ff85-4634-b9b1-5303724293d4)
 
 # Examples
-When importing the LUTE plugin, a folder containing some examples is also included. Such examples showcase some of the core features of the system. To get started, we suggest checking out the 'Demo' scene (_Assets|LUTESampleExamples|Scenes|LUTEGames|Demo_). This scene offers you a base template to work from which includes all required prefabs to use all orders in LUTE. You can use this base template to load a main and pause menu to navigate your first scene.
+When importing the LUTE plugin, a folder containing some examples is also included. Such examples showcase some of the core features of the system. To get started, we suggest checking out the 'Basic Game' and 'Demo' scenes (Assets/LUTE_Starter_Scenes/Scenes/Games). These scenes offers you a base template to work from which includes all required prefabs to use all orders in LUTE. You can use this base template to load a main and pause menu to navigate your first scene. You can also checkout the 'Level Select' scene to navigate to any of our example scenes using a graphical menu!
 
 When loading examples, one should consider having the Flow Engine window open to immediately show how each example scene is constructed in the Flow Engine. Users can then enter play mode and watch each node and orde being executed as the game is played through.
 
@@ -35,7 +35,7 @@ Creating a new scene in Unity for your first game is rather simple.
 # Menu: LUTE > Create
 The LUTE>Create submenu offers the following items:
 
-![createEngineMenu](https://github.com/user-attachments/assets/bb1471aa-5b64-4115-814f-3871b0a37fc5)
+![createEngineWindow](https://github.com/user-attachments/assets/c5229b4a-bde0-492e-acad-122e46cd8933)
 
 1. Create an empty engine
 2. Create an engine with blueprint or add a blueprint to an exisiting engine
@@ -43,7 +43,7 @@ The LUTE>Create submenu offers the following items:
 # Creating your first Flow Engine
 To create a LUTE Flow Engine: 
 
-1. Select `Loga>Create>Engine`
+1. Select `LUTE>Create>Engine`
 2. A new 'BasicFlowEngine' Game Object should appear in the hierarchy window.
 3. If the Flow Engine window was not open or created, this will be shown.
 4. If the new Flow Engine Game Object is not selected then please select this and you will see the Flow Engine properties in the Inspector Window and the properties on the Flow Engine window:
