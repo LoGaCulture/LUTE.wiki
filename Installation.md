@@ -3,7 +3,7 @@ This page explains how to get LUTE setup within Unity.
 # Forking or Cloning the Repository
 You can either use our package or simply clone/fork from our repository. The benefit of forking is faster updates and you can also help collaborate with us to extend our system further. We have created a 'simple' tutorial on using GitHub Desktop to carry out this action if you need the assistance. Please see below and let us know if you have more questions on this!
 
-[GitHub_Tutorial-8.pdf](https://github.com/user-attachments/files/18411699/GitHub_Tutorial-8.pdf)
+[GitHub_Tutorial-LUTE.pdf](https://github.com/user-attachments/files/18411703/GitHub_Tutorial-LUTE.pdf)
 
 # Installing LUTE Prerequisites:
 1. Install the latest version of [Unity 3D](https://unity.com/download) for your chosen platform or anything after 2022.
