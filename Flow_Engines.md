@@ -9,9 +9,6 @@ A typical Engine contains Nodes and Groups which are linked either directly (i.e
 You will need to have the Flow Engine window open to work with LUTE. First of all, open this up and get it docked:
 
 1. Open the window by selecting the item from the top context drop-down menus: `LUTE>Show Engine Menu`
-
-![showWindowContexts](https://github.com/LoGaCulture/LUTE/assets/9216959/f6d38b5c-1b04-4218-89e2-7f4b43ba3c5b)
-
 2. Drag-and drop the window to the location you wish to dock it:
 
 ![windowDocked](https://github.com/LoGaCulture/LUTE/assets/9216959/77110f22-052d-46a3-b1cb-853ef0b48307)
@@ -40,6 +37,6 @@ Zooming allows you to view your window and nodes from a greater distance or see 
 ![zoomWindow](https://github.com/LoGaCulture/LUTE/assets/9216959/f984ecd9-7230-4a89-a5ae-b05108f713a1)
 
 # Toolbar Buttons
-Next to the zoom slider there are some other buttons which include annotations and map features (see [Annotations](Annotations) and [Map and Location](Maps_Locations) for more details). The other button is `Centre Window` which will centre the window around all the nodes on the window (this is useful when wanting to get an overview of your project of if your ever get lost!)
+Next to the zoom slider there are some other buttons which include map features ([Map and Location](Maps_Locations) for more details). The other button is `Centre Window` which will centre the window around all the nodes on the window (this is useful when wanting to get an overview of your project of if your ever get lost!)
 
 This concludes the guide for using the Flow Engine and window. We suggest playing around with the examples and the above guide to get comfortable with navigating and using the Flow Engine! Good luck and have fun!
