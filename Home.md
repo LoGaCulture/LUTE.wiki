@@ -23,7 +23,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Variables and Condition Statements](Variables_Condition_Statements)
 * [Maps and Locations](Maps_Locations)
 * [Extended Reality](Extended_Reality)
-* [Rich_Text_Tags](Rich Text Tags)
+* [Rich Text Tags](Rich_Text_Tags)
 * [Save System](Save_System)
 * [Third-Party Support and Prerequisites](Third_Party)
 * [FAQ](FAQ)
