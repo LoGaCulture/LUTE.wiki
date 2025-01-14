@@ -1,6 +1,6 @@
 A core concept of LoGaCulture is location. Location of heritage sites, people and history is the heart of this project and therefore using locations in LUTE is a key aspect of the tool.
 
-Locations are defined as custom [Variables](Variables_Condition_Statements) which use a string to store coordinates (latitude and longitude); this string is converte into a vector 2 of type double (for precision) for the purposes of converting physical locations to game space positions.
+Locations are defined as custom [Variables](Variables_Condition_Statements) which store a scriptable object that include details of a specific location (most importantly, latitude and longitude).
 
 Locations are used in a myriad of Orders, Nodes and Condition statements. A common use of a location will be to tie it to a specific Node - ensuring that the location provided must match the Node's location before it executes the first Order in the list.
 
@@ -47,7 +47,7 @@ Under the `GENERAL` drop-down you can also search for specific locations using k
 ## Creating a new Location Variable
 Adding a new Location Variable can be done in two ways:
 
-1. You can find coordinates of a specific location, create a variable in the Flow Engine Inspector and copy the coordinates into the value
+1. You can create a new `LocationInfo `scriptable object by right-clicking in your project folder or selecting 'Assets' then `Create/LUTE/LocationInfo`.
 2. Add a location using the Map Window by right-clicking where you wish your desired location to be and enter the details you wish for the location:
 
 ![mapLocationWindow](https://github.com/LoGaCulture/LUTE/assets/9216959/a85967e3-dfd8-426e-b1be-1a494cd78616)
@@ -65,6 +65,15 @@ In our example, we name our location 'Info Hub' with the colour white and a cust
 
 Adding custom icons will require you to ensure that the locations are not too big or too small on the map but pleae ping us on Discord/Issue request on GitHub for more information on this.
 
+## Creating Custom Location Infos
+By following the first step you can create a new scriptable object that will hold information about a specific location. This may include the name of the location, the position, radius size and more! **It is important that you place these location scriptable objects within a folder named 'Resources' so our backend can find them without overloading the system.**
+
+![locationSO](https://github.com/user-attachments/assets/41183922-8c6c-4d63-9b9c-dc5bcda33f0d)
+
+Once you are happy with your Location you can then create a new variable on the Engine and then reference your new location scriptable object.
+
+![locationVar](https://github.com/user-attachments/assets/d0ab7216-4b32-4b14-95f1-b9b13be5de0d)
+
 # Using Location Variable on Nodes
 Now we have a new location, we can use this a multitude of ways. Quite often we will have content that will commence on a given Node and this will require players to be a specific location to be executed. Rather than using a series of complex condition statements for every piece of content, we simplify this by including a property on each Node called `Node Location` which ensures that the Node will not execute until the player has arrived at the specific location.
 
@@ -75,10 +84,16 @@ To set up a Node with our new variable we will:
 
 ![nodeLocation](https://github.com/LoGaCulture/LUTE/assets/9216959/66301466-1fbb-433c-9f3f-966fa38eeb64)
 
-
 3. Choose the most recent Location Variable we just created.
 
 This will ensure that the Node will never execute even if it has an `Game Started Event Handler` unless the Location has been met.
+
+## Using Locations as Event Handlers
+Quite often you may wish to not only play content when a player reaches a location but extend this funtionality. For example, you may wish for the player to press the location pin rather than it automatically be triggerd or you may wish to update the location pin visuals depending on the state of a Node. To do so change the `Event Handler` on a `Node` to 'Location/OnLocation'.
+
+You can then update the Location field to your desired location variable and customise the properties of this event handling to suit your needs.
+
+![locationEventHandler](https://github.com/user-attachments/assets/df2386e2-ad01-47ad-acba-8a75dae74ec5)
 
 # Using Locations in Condition Statements
 Another common use case for Location Variables is to use them in [Condition Statements](Variables_Condition_Statements). For example, perhaps some Orders on a Node will want to fire whereas some will require a Location to be met. To do so:
