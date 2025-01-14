@@ -13,7 +13,9 @@ All of the creation takes place within the Flow Engine Window and you can see yo
 ![windowDocked](https://github.com/user-attachments/assets/60536c8a-ff85-4634-b9b1-5303724293d4)
 
 # Examples
-When importing the LUTE plugin, a folder containing some examples is also included. Such examples showcase some of the core features of the system. To get started, we suggest checking out the 'Basic Game' and 'Demo' scenes (Assets/LUTE_Starter_Scenes/Scenes/Games). These scenes offers you a base template to work from which includes all required prefabs to use all orders in LUTE. You can use this base template to load a main and pause menu to navigate your first scene. You can also checkout the 'Level Select' scene to navigate to any of our example scenes using a graphical menu!
+When importing the LUTE plugin, a folder containing some examples is also included. Such examples showcase some of the core features of the system. 
+
+To get started, we suggest checking out the 'Basic Game' and 'Demo' scenes (Assets/LUTE_Starter_Scenes/Scenes/Games). These scenes offers you a base template to work from which includes all required prefabs to use all orders in LUTE. You can use this base template to load a main and pause menu to navigate your first scene. You can also checkout the 'Level Select' scene to navigate to any of our example scenes using a graphical menu!
 
 When loading examples, one should consider having the Flow Engine window open to immediately show how each example scene is constructed in the Flow Engine. Users can then enter play mode and watch each node and orde being executed as the game is played through.
 
