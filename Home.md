@@ -21,7 +21,6 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Groups](Groups)
 * [Unlocking Nodes/Groups](Unlocking_Nodes)
 * [Variables and Condition Statements](Variables_Condition_Statements)
-* [Annotations](Annotations)
 * [Maps and Locations](Maps_Locations)
 * [Extended Reality](Extended_Reality)
 * [Save System](Save_System)
