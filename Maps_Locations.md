@@ -4,6 +4,11 @@ Locations are defined as custom [Variables](Variables_Condition_Statements) whic
 
 Locations are used in a myriad of Orders, Nodes and Condition statements. A common use of a location will be to tie it to a specific Node - ensuring that the location provided must match the Node's location before it executes the first Order in the list.
 
+# Mapbox Attribution
+LUTE currently uses Mapbox and Open Street Maps which requires attribution on public releases. You can find out more by heading to: https://docs.mapbox.com/help/dive-deeper/attribution/.
+
+We have included a prefab which you can place into your scene which will cover the basics outlined in the above link. This prefab can be found in: `LUTE>Resources>Prefabs>MapboxAttribution`. Once placed into the scene, ensure that the Canvas on the object points to the camera which is used to render the map as the Attribution object uses the 'Map' layer (ensure the camera renders this layer if you cannot see it during runtime). You can see a working example of this in the 'Demo' or 'BasicGame' demo scenes.
+
 # Adding Locations
 To first add a location you must open the map up. To do so:
 
