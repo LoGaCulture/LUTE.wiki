@@ -32,7 +32,8 @@ You can display Achievements in two ways:
 1. Displaying them on a pre-built list (which you can customise if you desire, often by duplicating the list object).
 ![image](https://github.com/user-attachments/assets/96bab7b1-0841-41aa-94c2-1668d5d76fa2)
 1. Showing an Achievement Display Item in the game when a player unlocks or progresses an Achievement.
-![image](https://github.com/user-attachments/assets/78810e1f-3736-4aa2-9261-e86368548699)
+![image](https://github.com/user-attachments/assets/78810e1f-3736-4aa2-9261-e86368548699) 
+![image](https://github.com/user-attachments/assets/8f6453d6-d94f-40f1-ad6b-51398ba0a6f8)
 
 These two objects can be found in the Demo scene as children of the 'Achievement' object. The Canvas used to display the list uses a  pre-defined class to fill the list with the Achievements and update their style when they have been progressed or unlocked and the Achievement Display object uses a class to listen to similar events and then create a simple canvas object which fades over time. You can customise these further (often by duplicating these objects or their relevant prefabs). 
 
