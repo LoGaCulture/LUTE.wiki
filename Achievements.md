@@ -1,40 +1,50 @@
-Achievements (or quests, missions etc.) can either be a set objective that the player must complete or an objective which is progressed over the course of an experience. 
+Achievements (or quests, missions or any other terminology that one uses in their game) are goals or milestones players complete to earn rewards or recognition for their progress.
 
-Achievements can be defined in the object `AchievementList` which is found in `LUTE>Resources>Achievements`.
+In our 'Demo' Scene there is a specific parent object that contains all the other objects and classes that you will need for our Achievement System to function correctly. Within this page we break down these individual objects and outline how you can begin to create your own rather custom achievements and how they can be progressed or unlocked with ease using built-in Order management.
 
-This list does not need to be in the scene at runtime to work but certain objects or Order may need reference to it.
+# LUTE Achievement Rules
+The first object and corresponding class we look towards is the `LUTEAchievementRules`. This object and relevant class is required to be in your game for Achievements to function correctly; this also includes the use of the `LUTEAchievementSignalReciever` class/component as well. 
 
-# Adding Achievements
-Achievements are not defined by specific behaviours but are used more for descriptors of information regarding a specific achievement. So collecting coins will not progress if a player collects coins but will progress if you tell the LUTE system to do so; attempting to drive achievements by specific behaviours would lead to more and more code so we decided to keep things simple.
+![image](https://github.com/user-attachments/assets/a1b1da8b-aae5-4535-9dc9-10222719ea52)
 
-When selecting the Achievement List object you will see a list of example achievements. You can delete these or you can add a new achievement to list by selecting the plus ('+') icon.
+Together these components handle the actual functionality of your Achievement system. They handle managing exisiting Achievements, unlocking Achievements and contain the rules that define the `LUTEAchievementList` itself. The signal listener is simply listening for events that are called in various places by the Achievement system and acting in response (such as informing the display system when an Achievement is unlocked and therefore needs to show this on a Canvas). 
 
-![achivementList](https://github.com/LoGaCulture/LUTE/assets/9216959/4e347006-e44f-4b36-81e7-12759222d6f5)
+## LUTE Achievement List
+The LUTE Achievement Rules requires a list of Achievements to function correctly! You can create your own list by using the right-click asset creation menu and heading to: `LUTE>Achievement List` or you can simply duplicate an exisiting Achievement List (just ensure you define an ID for the list that is unique). 
 
-Achievments have an ID which is what is used to define them in other cases such as Orders. They can be 'simple' or 'progress' type which will either mean that an achievement requires a number to be progressed or 'simple' will mean that it requires one action to be set as true to complete.
+![image](https://github.com/user-attachments/assets/32f06843-b341-452f-955c-f8196ebe990f)
 
-You can also hide achievements in the list then give it a name and description - this will be what is shown on the achievement list panel in experiences. You can also provide images relating to the unlocked/locked status of the achievement as well as specific sounds which play when that acheivements has been unlocked.
+## LUTE `Achievements`
 
-# Using Achievements
-The most common way you would use an achievement would be to:
+The Achievement List is a list of `Achievements` which are scriptable objects that contain information of an Achievement. You can override this class using code to define a custom verion of an Achievement or extend the functionality of the base Achievement. Basic Achievements are defined by: 
 
-1. Create and define your desired achievement - in this case we are collecting 5 coins.
-2. Use this in conjunction with other behaviours on Orders/Nodes.
-3. In this case, the player will be rewarded 10 coins for reaching a specific location.
+* A unique ID which is defined by the user.
+* Their type (either `Simple` or `Progressive` (i.e., an Achievement that simply gets unlocked or requires an amount of progress to be achieved before unlocking).
+* Display options including their name, description and visual options.
 
-![coinsOrder](https://github.com/LoGaCulture/LUTE/assets/9216959/1bd3fdbd-5eee-4a61-a454-7491ab296ccd)
+![image](https://github.com/user-attachments/assets/ffbe7908-782a-4b1f-b569-e20f89ccb917)
 
-4. We then add the Order `Achievement`, select the 'Coins' Achievement and set the progress boolean to true before setting how much we wish to progress this Achievement - as we have collected 10 coins we will set this to 10.
+You can create these Achievements by using the right-click asset creation menu and heading to: `LUTE>Achievement`. Then you can fill your Achievement List with a series of these Achievement objects.
 
-![achievementCoins](https://github.com/LoGaCulture/LUTE/assets/9216959/1e131485-026a-435a-8d39-3072dc6fe97a)
+# Displaying the Achievements 
+You can display Achievements in two ways: 
 
-5. Upon completing an Achievement, if there is a `AchievementCanvasDisplay` object in the scene, this will show a small UI display in the top left which indicates to the player that an Achievement has been completed.
+1. Displaying them on a pre-built list (which you can customise if you desire, often by duplicating the list object).
+![image](https://github.com/user-attachments/assets/96bab7b1-0841-41aa-94c2-1668d5d76fa2)
+1. Showing an Achievement Display Item in the game when a player unlocks or progresses an Achievement.
+![image](https://github.com/user-attachments/assets/78810e1f-3736-4aa2-9261-e86368548699)
 
-![achievementDisplay](https://github.com/LoGaCulture/LUTE/assets/9216959/2032ee34-74b6-4fee-87f5-8efde40010d2)
+These two objects can be found in the Demo scene as children of the 'Achievement' object. The Canvas used to display the list uses a  pre-defined class to fill the list with the Achievements and update their style when they have been progressed or unlocked and the Achievement Display object uses a class to listen to similar events and then create a simple canvas object which fades over time. You can customise these further (often by duplicating these objects or their relevant prefabs). 
 
-6. Additionally, if there is an `AchievementCanvas` in the scene, this will also be updated to reflect the Achievement List in the project.
-7. You can use the `Achievements>ShowList` Order to trigger to Achievement Canvas on/off when in game.
+# Using Achievements within Orders
+Current there are four Orders that relate to our Achievement system: 
 
-![achievementCanvas](https://github.com/LoGaCulture/LUTE/assets/9216959/b54a6595-509f-4b9a-b8c2-8128d1bd18da)
+![image](https://github.com/user-attachments/assets/6d36869b-8145-4809-9cc2-dd72f0562c12)
 
-Achievements will be persistent which means that they will be saved across play and not be reset when exiting and entering your game. You can reset Acheievements on the `AchievementList` object by selecting the 'Reset Achievements' button.
+1. `Create Achievements List Button` will create a button that when pressed opens the Achievement List in game; if there is no list in the game or canvas, the Order may return false or create these aspects for you.
+2. `Progress Achievement` will simply progress an Achievement provided an ID has been supplied. You can choose whether to 'Set' the progress or simply add to the progress. If an Achievement is already unlocked and we have reached maximum progress then nothing will occur. If the Achievement's current progress is higher than the 'Target Progress' the Achievement will unlock.
+3. `Show Achievement List` will simply show the Achievement List in the game. If there is no list provided or none found in the scene then this will return false. If there is no Canvas to render the List then this is often created at runtime.
+4. `Unlock Achievement` will simply unlock an Achievement based on the ID supplied. If the Achievement is already unlocked then no action will occur. You should ideally have a list and Canvas Display for Achievements already in the scene but often these can be remedied during runtime operations.
+
+# Saving Achievements
+If you are using the save system provided by LUTE, the Achievements will be saved whenever an action occurs for an Achievement. For example, if an Achievement is unlocked, the save system registers this and will load the saved status of all Achievements upon the game starting up again. This ensures that when a player unlocks an Achievement and restarts the game that the Achievement List will correctly be populated based on the save file.
