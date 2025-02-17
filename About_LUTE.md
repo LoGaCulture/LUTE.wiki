@@ -21,11 +21,3 @@ Those who wish to contribute to LUTE may do so freely. Bugs, new features or sug
 [Dr Jack Brett](https://github.com/Jacki3) is the main author of LUTE along with [Dr Yoan-Daniel Malinov ](https://github.com/IoIoToTM).
 
 [Dr David Millard](https://www.southampton.ac.uk/people/5wzk7h/professor-david-millard) and [Dr Charlie Hargood](https://staffprofiles.bournemouth.ac.uk/display/chargood) have also supported this project as principal investigators for the two work packages related to the LoGaCulture project from Bournemouth and Southampton University
-
-# Define: Legal Matters
-[Open Source MIT License].
-
-[Creative Commons Attribution-NonCommercial License].
-
-[Creative Commons Attribution-NonCommercial License]: https://creativecommons.org/licenses/by-nc/3.0/
-[Open Source MIT License]: https://github.com/snozbot/fungus/blob/master/LICENSE
