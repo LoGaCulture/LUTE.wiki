@@ -1,5 +1,8 @@
 - [[Home]]
 - [[Installation]]
-- [[The_Basics]]
+- [[The Basics|The_Basics]]
+- [Getting Started](#getting-started-with-lute)
+- [Making Games with LUTE](#making-games-with-lute)
+- [Advanced LUTE Development](#advanced-lute-development)
 - [[Cookbook]]
 - [[FAQ]]
