@@ -34,7 +34,6 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [[Characters]]
 * [Achievements](Achievements)
 * [Inventory System](Inventory)
-* [Saving Games](Save_System)
 ## Custom Features
 * [Postcards and Stickers](Postcards_Stickers)
 * [Revealing and Hiding Locations](LocationRevealing)
@@ -51,4 +50,3 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [AR Interaction and placing objects](https://github.com/LoGaCulture/LUTE/wiki/AR-Interaction-and-placing-objects)
 * [Branching Narrative](https://github.com/LoGaCulture/LUTE/wiki/Branching-Narrative)
 * [AR Puzzles](https://github.com/LoGaCulture/LUTE/wiki/AR-Puzzles)
-* [Inventory Use](https://github.com/LoGaCulture/LUTE/wiki/Using-the-Inventory)
