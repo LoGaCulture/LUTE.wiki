@@ -12,7 +12,7 @@ LUTE originated from research within the [LogaCulture](https://logaculture.eu/) 
 **LUTE is and always will be free and open source!**
 
 # Define: Contributions
-Those who wish to contribute to LUTE may do so freely. Bugs, new features or suggetions and additional source code can be added directly to the GitHub repository. Additionally, spread the word and join our Discord (link to be disclosed) - we would be more than happy to welcome you!
+Those who wish to contribute to LUTE may do so freely. Bugs, new features or suggetions and additional source code can be added directly to the GitHub repository. Additionally, spread the word and join our Discord (link to be disclosed after the research project has come to a close) - we would be more than happy to welcome you!
 
 * Track Issues: [Issue Tracker](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/issues)
 * Pull or Add to Source: [Pull Requests](https://github.com/IoIoToTM/LoGaCulture-Authorship-Tool/pulls)
