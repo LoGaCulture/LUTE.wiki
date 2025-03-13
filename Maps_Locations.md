@@ -118,7 +118,11 @@ Then on a Node we can override Location's current status to custom with the give
 
 ![image](https://github.com/user-attachments/assets/819858a4-5838-4543-af05-8673ee414ae4)
 
-Now when this Node is called, the location status will be set to custom and the related location marker will use the display list to draw the related display options for the custom 'Rabbit' option. You can 'Force Permanent Change' when doing so which forces the location to never update its status regardless of any other runtime changes. If you wish to revert these changes then simply use the `Unlock Location Marker Visuals` Order:
+Now when this Node is called, the location status will be set to custom and the related location marker will use the display list to draw the related display options for the custom 'Rabbit' option. 
+
+![image](https://github.com/user-attachments/assets/2330669e-179b-4061-be20-548027db833d)
+
+You can 'Force Permanent Change' when doing so which forces the location to never update its status regardless of any other runtime changes. If you wish to revert these changes then simply use the `Unlock Location Marker Visuals` Order:
 
 ![image](https://github.com/user-attachments/assets/fca95e07-17e2-4bfd-9742-a0e3e363c3fd)
 
