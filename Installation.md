@@ -46,7 +46,8 @@ Any troubles with updating then please let the team know on Discord/Issue Tracke
 # System Requirements
 - We recommend installing the latest version of [Unity].
 - LUTE requires at least Unity 5.0 and is not compatible with Unity 4.x or earlier.
-- LUTE works with both the PC & Mac versions of Unity (currently only tested on Android and Window builds!)
+- LUTE works with both the PC & Mac versions of Unity
+- LUTE builds to all known mobile platforms
 - Official Unity list of [system requirements].
 
 [Unity]: http://unity3D.com/get-unity
