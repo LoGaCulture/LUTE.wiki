@@ -85,15 +85,3 @@ A common trope you will find in narrative games is dialogue and dialogue boxes. 
 ![dialogueExample](https://github.com/user-attachments/assets/b546fb13-0fb7-45be-919d-48bcc6d1ee60)
 
 You have just created your first experience using the LUTE authoring tool! Checkout further tutorials for more detailed stuff!
-
-# Build Issues
-If you are building your game to mobile (Android or iOS) you may find some errors during your build process (rather typical with Unity development). However, there may be one issue that you face which is related to some deprecated code found in Mapbox. The issue relates to gradle properties and may look like this:
-
-![buildFail](https://github.com/user-attachments/assets/253f4c1c-772f-4c48-8553-6182ed7890fc)
-
-If you recieve this error, we have a temporary fix:
-
-1. Navigate to: `Library\Bee\Android\Prj\IL2CPP\Gradle` and open the `gradle.properties` with your chosen text editor.
-2. Add the following line to the end of the file: `android.jetifier.ignorelist=support-v4-25.1.0`.
-3. Try rebuilding with *hopefully* no errors!
-4. Please contact us or report an issue if you find yourself stuck with building using LUTE!
