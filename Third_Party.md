@@ -34,7 +34,7 @@ Now we have correctly set our preferences and materials, we suggest playing the 
 
 1. `Auto Graphics API` is off and the render list looks like the screenshot below (this is for AR rendering aspects).
 ![image](https://github.com/user-attachments/assets/befa3588-b73b-4232-a497-dd92481ffdb7)
-2. `Minimum API Level` is set to 24.
+2. `Minimum API Level` is set to 24 or higher.
 ![image](https://github.com/user-attachments/assets/a778de30-dc59-4732-adb3-87164fde1479)
 3. `Application Entry Point` is set to 'Activity' (for older java based plugins such as Mapbox).
 ![image](https://github.com/user-attachments/assets/ad78bb01-4fb5-47a1-8d1e-6e803288184b)
