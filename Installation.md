@@ -20,6 +20,7 @@ You can then either import the package in two ways:
 
 1. Ensure that your Unity project is open and then open the LUTE .unitypackage file from your file explorer. This will show you the import dialogue box in your Unity project - go ahead and import all assets.
 2. Import LUTE into the new project by selecting Assets > Import Package > Custom Package. Ensure you choose the latest .unitypackage file you just downloaded and import all assets when prompted.
+3. Head on over to the [[Third_Party]] page to ensure you have the correct packages, layers and build settings after importing the package. **This step is critical so please do not skip it.**
 
 # Getting Started
 1. Open the Flow Engine window by selecting LoGa>Show Engine Window. This will be where all your creations take place!
