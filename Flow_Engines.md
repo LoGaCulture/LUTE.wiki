@@ -8,7 +8,7 @@ A typical Engine contains Nodes and Groups which are linked either directly (i.e
 # The Flow Engine Window
 You will need to have the Flow Engine window open to work with LUTE. First of all, open this up and get it docked:
 
-1. Open the window by selecting the item from the top context drop-down menus: `LUTE>Show Engine Menu`
+1. Open the window by selecting the item from the top context drop-down menus: `LUTE>Show Engine Window`
 2. Drag-and drop the window to the location you wish to dock it:
 
 ![windowDocked](https://github.com/LoGaCulture/LUTE/assets/9216959/77110f22-052d-46a3-b1cb-853ef0b48307)
