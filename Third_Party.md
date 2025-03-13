@@ -1,4 +1,4 @@
-Now you have imported LUTE using the package version, it is important to setup a few items to ensure that you can run the scenes as intended and build to multiple platforms without hassle!
+Now you have imported LUTE using the package version, it is important to setup a few items to ensure that you can run the scenes as intended and build to multiple platforms without hassle! This applies to version v1.2.0-alpha or above as these packages no longer included project settings or package dependencies.
 
 # Required AR Packages
 As our system uses augmented reality it is imperative that the correct packages are installed.
