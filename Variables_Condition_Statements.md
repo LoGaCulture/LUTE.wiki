@@ -4,7 +4,7 @@ LUTE defines variables that will live on Flow Engines. Rather than forcing desig
 ## Define: Variable
 Simply put, a variable is named location to store data. Variables exist on the Flow Engine and are used to keep track of progress, items, choices and more related to the player. They are often used to pass data from one order to another or be used when checking conditions.
 
-Variables do not automatically save and restore between play but the `Save Variable` mechanisms can be used to save and load variables from/to disk.
+Variables will save when using the save related Orders or if you ever save the game at any point.
 
 Typically when using conditional statements, we use a variable and an operation (such as equals or does not equal). This evaluation is typical when using common variable types (such as integers and strings) and will compare the provided input with the variable in question. However, certain variables (such as inventory items and locations) will use more complex evaluation methods; whilst it is not imperative to understand this at a high level, if one wishes to create new variables and custom evaluation methods then they should seek to understand this further.
 
