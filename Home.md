@@ -41,7 +41,7 @@ A comprehensive list of pages is found to the right, and you can use the search 
 * [Coding Tips](Coding_Tips)
 * [Coding Standard](Coding_Standard)
 * [Adding New Orders](Adding_Orders)
-* [Adding New Event Handlers](New_Event_Handlers)
+* [Adding New Event Handlers](Event_Handlers)
 * [Adding New Variables](New_Variables)
 * [Customising Prefabs and Exisiting Scripts](New_Prefabs)
 # LUTE Cookbook
