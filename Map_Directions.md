@@ -1,4 +1,3 @@
-# Map Directions
 Using locations in games is a great way to give the player a sense of freedom! However, for more complex paths or perhaps just to offer a more user friendly experience directions can be a handy resource to offer players.
 
 As such, LUTE offers some simple directions using the Mapbox navigation API. You can find an example within the project simply called 'LUTEDirections'. 
