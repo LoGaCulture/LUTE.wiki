@@ -12,22 +12,24 @@ You can either use our package or simply clone/fork from our repository. The ben
 ![URPinstall](https://github.com/LoGaCulture/LUTE/assets/9216959/f71e12dc-6a21-4437-a18e-cfdce6377fe5)
 
 3. Allow the project to create and launch into Unity.
-4. If you are going to use the .unitypackage release rather than clone/fork our repository, then please see the guidance below on how to set everything up. At this stage however, we suggest:
+
+# Installing LUTE from GitHub releases:
+As LUTE is currently not on the Asset Store (but will be soon!) you must download the latest release from our [GitHub page](https://github.com/LoGaCulture/LUTE/releases/latest).
+
+If you are going to use the .unitypackage release rather than clone/fork our repository, then please see the guidance below on how to set everything up. At this stage however, we suggest:
 
 - Closing your Unity project.
 - Copying the `manifest.json` file included in the latest release.
 - Replacing the `manifest.json` in your project (found in 'Your Project/Packges) with the manifest contained within the release.
 - Re-open your project and ensure the correct packages have been installed.
-- You can now continue on with the next steps (see below).
-
-# Installing LUTE from GitHub releases:
-As LUTE is currently not on the Asset Store (but will be soon!) you must download the latest release from our [GitHub page](https://github.com/LoGaCulture/LUTE/releases/latest).
+- You can now continue on with the next steps.
 
 You can then either import the package in two ways:
 
 1. Ensure that your Unity project is open and then open the LUTE .unitypackage file from your file explorer. This will show you the import dialogue box in your Unity project - go ahead and import all assets.
 2. Import LUTE into the new project by selecting Assets > Import Package > Custom Package. Ensure you choose the latest .unitypackage file you just downloaded and import all assets when prompted.
-3. Head on over to the [[Third_Party]] page to ensure you have the correct packages, layers and build settings after importing the package. **This step is critical so please do not skip it.**
+
+Head on over to the [[Third_Party]] page to ensure you have the correct packages, layers and build settings after importing the package. **This step is critical so please do not skip it.**
 
 # Getting Started
 1. Open the Flow Engine window by selecting LoGa>Show Engine Window. This will be where all your creations take place!
