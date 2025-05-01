@@ -9,6 +9,13 @@ As our system uses augmented reality it is imperative that the correct packages 
 
 ![image](https://github.com/user-attachments/assets/93f2b158-acb2-4679-86b8-8c1f157508e4)
 
+Alternatively, you can replace the `manifest.json` file found within your packages folder with the one that is included with the .unitypackage release. Simply:
+
+1. Close your project.
+2. Copy the `manifest.json` file from the release, replace the same file found within 'Your Project/Packages'.
+3. Re-open your project and allow the required packages to install.
+4. You can use the helper window under 'LUTE/Utilities/Dependency Helper' to ensure all required packages and samples are installed correctly. 
+
 # Map Layer
 For the map features to work and render correctly, we use a specific layer called 'Map' to allow our objects and cameras to know what to render and how to handle specific objects using this layer. To set this up, simply:
 
