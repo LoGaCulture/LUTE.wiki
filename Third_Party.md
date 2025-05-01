@@ -21,14 +21,6 @@ For the map features to work and render correctly, we use a specific layer calle
 
 5. All objects that use this layer should update automatically but you can test it out by playing the demo scenes.
 
-# Updating Materials for URP
-If you are using URP then there are two materials that will require updating. These are:
-
-- 'TerrainMaterial'
-- 'OrangeMaterial'
-
-Click on the materials then navigate to `Edit/Rendering/Universal Render Pipeline` and update the materials for URP purposes.
-
 # Android Build Settings
 Now we have correctly set our preferences and materials, we suggest playing the demo scenes to ensure they work correctly. When ready to build to Android please note the following build settings should be set to ensure the game works as intended. Please note this is just for Android.
 
