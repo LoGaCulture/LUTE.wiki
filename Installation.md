@@ -12,6 +12,12 @@ You can either use our package or simply clone/fork from our repository. The ben
 ![URPinstall](https://github.com/LoGaCulture/LUTE/assets/9216959/f71e12dc-6a21-4437-a18e-cfdce6377fe5)
 
 3. Allow the project to create and launch into Unity.
+4. If you are going to use the .unitypackage release rather than clone/fork our repository, then please see the guidance below on how to set everything up. At this stage however, we suggest:
+
+- Closing your Unity project
+- Copying the `manifest.json` file included in the latest release
+- Replacing the `manifest.json` in your project (found in 'Your Project/Packges) with the manifest contained within the release
+- Re-open your project and ensure the correct packages have been installed
 
 # Installing LUTE from GitHub releases:
 As LUTE is currently not on the Asset Store (but will be soon!) you must download the latest release from our [GitHub page](https://github.com/LoGaCulture/LUTE/releases/latest).
