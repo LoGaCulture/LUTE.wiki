@@ -7,7 +7,7 @@ You can either use our package or simply clone/fork from our repository. The ben
 
 # Installing LUTE Prerequisites:
 1. Install the latest version of [Unity 3D](https://unity.com/download) for your chosen platform (we currently are using Unity 6000.x and plan to build our system to be backwards compatible - currently we suggest using Unity 6000 for your own sanity).
-2. Open Unity via the Unity Hub and create a new project (we suggest using the Universal Render Pipeline - URP but any basic template works).
+2. Open Unity via the Unity Hub and create a new project (we suggest using the Universal Render Pipeline (URP) but any basic template works).
 
 ![URPinstall](https://github.com/LoGaCulture/LUTE/assets/9216959/f71e12dc-6a21-4437-a18e-cfdce6377fe5)
 
