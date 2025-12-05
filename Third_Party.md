@@ -1,5 +1,8 @@
 Now you have imported LUTE using the package version, it is important to setup a few items to ensure that you can run the scenes as intended and build to multiple platforms without hassle! This applies to version v1.2.0-alpha or above as these packages no longer included project settings or package dependencies.
 
+# Input Handling
+With recent versions of Unity, the default input handling is set to use Input System Package (the new version). However, elements of our system use the old input system. Once you have opened your default project to import our tool into, it is suggested that you update the input handling to use 'both' input systems. This can be found in Player Settings (within the project settings 'Edit>Project Settings> Player' labeled as 'Active Input Handling').
+
 # Required AR Packages
 As our system uses augmented reality it is imperative that the correct packages are installed.
 
